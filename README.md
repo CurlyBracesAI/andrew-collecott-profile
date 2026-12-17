@@ -72,9 +72,11 @@ Companies that want an AI agent or app built to streamline their operations. I c
 
 # How I Build
 
-Nov 20, 2026 · Andrew Collecott
+Dec 17, 2026 · Andrew Collecott
 
 I build production AI apps and agents by directing a small team of AI coding agents, each with a defined role, under written rules, approvals and independent, adversarial review. I decide what gets built and what goes live; the agents write and check the code.
+
+When speed matters I start in low-code and AI-builder tools such as Make, n8n and Replit, then move the work onto custom code through this same process once it outgrows them.
 
 ## How a change moves
 
@@ -134,5 +136,14 @@ A passing test is not treated as proof that the result is right.
 - **It keeps improving after launch.** The same process maintains and extends what I build, as it does for my own two products in daily use.
 
 This process runs RosieCare, an AI patient engagement platform for therapy practices, and RosieRE, the AI onboarding agent behind my own office-matching business.
+
+## Links
+
+- LinkedIn: [linkedin.com/in/andrew-collecott-6b45931a](https://www.linkedin.com/in/andrew-collecott-6b45931a/)
+- RosieCare: [rosie.curlybraces.ai](https://rosie.curlybraces.ai/)
+- GitHub profile: [github.com/CurlyBracesAI/andrew-collecott-profile](https://github.com/CurlyBracesAI/andrew-collecott-profile)
+- Wellspring Suites: [wellspringsuites.com](https://www.wellspringsuites.com/)
+- WhoDidntOpen: [whodidntopen.curlybraces.ai](https://whodidntopen.curlybraces.ai/)
+- Curly Braces: [curlybraces.ai](https://curlybraces.ai/)
 
 </details>

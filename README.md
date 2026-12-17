@@ -12,6 +12,8 @@ I design and ship AI agents and applications that sit on top of, and alongside, 
 
 I build with AI coding agents under a spec-driven process. I write the specifications, architecture, and decision records, the agents write the code, and I test, deploy, and operate the result. I run a small team of AI agents with defined roles (an architect that audits and reviews, a developer that implements, an interface developer and a planning assistant), working through a shared handoff log with written approvals, independent, adversarial review and saved regression tests before anything is released. I often run the architect role across two tools to get competing views on a change. My focus is AI that is safe to put in front of customers: staged workflows, human-in-the-loop review of AI-drafted messages before they are sent, and infrastructure designed for HIPAA-regulated data.
 
+I work across both low-code and custom code, and I specialise in moving businesses from one to the other — taking agents and applications off low-code and AI-builder tools like Make, n8n, Zapier, Replit and Lovable and onto custom Python/TypeScript, as I did moving RosieRE from a Make.com automation to a custom TypeScript system.
+
 I come to this as an operator. I founded Wellspring Suites, which matches therapists and wellness professionals with office space from a network of over 100 partner suites across New York, and have run it since 2020. AI agents now handle its client onboarding, shortlist reports, introductions, tour scheduling, and follow-ups. I built these systems to solve problems in my own businesses and those of my clients.
 
 ## Best fit
@@ -31,7 +33,7 @@ Companies that want an AI agent or app built to streamline their operations. I c
 
 **RosieRE: AI onboarding agent for Wellspring Suites** (founder and builder) — a platform consisting of about 15 AI agents, each automating one stage of the client onboarding journey.
 
-- Built on top of Pipedrive, replacing a Make.com automation. Pipedrive is the first CRM supported, with others planned. It parses inquiries from web forms, email, voicemail, and SMS, screens about 100 partner listings with deterministic rules, then uses AI to rank the matches and draft a shortlist.
+- Built on top of Pipedrive, replacing a Make.com low-code automation with custom TypeScript. Pipedrive is the first CRM supported, with others planned. It parses inquiries from web forms, email, voicemail, and SMS, screens about 100 partner listings with deterministic rules, then uses AI to rank the matches and draft a shortlist.
 - About 15 agents run the full pipeline: intake & shortlists, survey updates, shortlist-only regeneration, location-partner introductions, partner notifications, intro follow-ups, tours, tour follow-ups, triage reports, partner check-ins, morning follow-ups (update summaries → make decisions → write drafts), and three backlog-triage stages (introduced to owner, in conversation with owner, actively touring).
 - A three-step daily follow-up workflow: Rosie keeps a saved summary of each active client's full history, decides office by office whether to contact the client, the owner, both or nobody, then writes one consolidated email and text per person.
 - Human in the loop: only the first-touch welcome sends automatically. Everything after that is saved as an unsent draft that I review, edit, and send one at a time.
@@ -49,10 +51,11 @@ Companies that want an AI agent or app built to streamline their operations. I c
 - **RosieCare:** TypeScript, React, Node.js/Express, PostgreSQL, Drizzle ORM, AWS (ECS Fargate, RDS, Bedrock, SES, SNS, S3, Secrets Manager), GitHub Actions, Google Calendar API, Claude models, Textmagic.
 - **RosieRE:** TypeScript, Node.js/Express, PostgreSQL, Railway, Pipedrive API, Fastmail, LangChain, Langfuse, Claude models, Postmark, Textmagic, Doppler.
 - **Built with:** Codex, Claude Code, Cline (VS Code), Cursor, Cowork and Hermes.
+- **Low-code / AI builders:** Make, n8n, Zapier, Replit, Lovable (the tools I build with when speed matters, and move off onto custom Python/TypeScript when they hit their limits).
 
 ## Availability
 
-10–20 hours per week, flexible-term engagements, 1099. New York (Eastern Time), remote or on-site in NYC.
+5–20 hours per week, flexible-term engagements, 1099. New York (Eastern Time), remote or on-site in NYC. Happy to start with a free review of your current setup.
 
 ## Links
 

@@ -59,9 +59,12 @@ Companies that want an AI agent or app built to streamline their operations. I c
 
 ## Links
 
-- How I Build: [HOW-I-BUILD.md](HOW-I-BUILD.md)
+- LinkedIn: [linkedin.com/in/andrew-collecott-6b45931a](https://www.linkedin.com/in/andrew-collecott-6b45931a/)
 - RosieCare: [rosie.curlybraces.ai](https://rosie.curlybraces.ai/)
+- GitHub profile: [github.com/CurlyBracesAI/andrew-collecott-profile](https://github.com/CurlyBracesAI/andrew-collecott-profile)
+- How I Build: [HOW-I-BUILD.md](HOW-I-BUILD.md)
 - Wellspring Suites: [wellspringsuites.com](https://www.wellspringsuites.com/)
+- WhoDidntOpen: [whodidntopen.curlybraces.ai](https://whodidntopen.curlybraces.ai/)
 - Curly Braces: [curlybraces.ai](https://curlybraces.ai/)
 
 <details>

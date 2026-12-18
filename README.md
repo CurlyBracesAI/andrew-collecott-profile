@@ -4,11 +4,11 @@ Dec 1, 2026 · @Andrew Collecott
 
 ## Headline
 
-AI Product Builder and Operator | AI agents and apps that streamline business operations | CRM and workflow automation, any industry
+AI Product Builder and Operator | AI agents and SaaS apps that streamline business operations | CRM and workflow automation, any industry
 
 ## Summary
 
-I design and ship AI agents and applications that sit on top of, and alongside, the tools a business already runs. I have built several multi-agent apps from scratch, taking each from initial concept through architecture, deployment, beta, and daily operation.
+I design and ship AI agents and applications that sit on top of, and alongside, the tools a business already runs. I have built several multi-agent apps from scratch, including a multi-tenant SaaS platform, taking each from initial concept through architecture, deployment, and daily operation.
 
 I build with AI coding agents under a spec-driven process. I write the specifications, architecture, and decision records, the agents write the code, and I test, deploy, and operate the result. I run a small team of AI agents with defined roles (an architect that audits and reviews, a developer that implements, an interface developer and a planning assistant), working through a shared handoff log with written approvals, independent, adversarial review and saved regression tests before anything is released. I often run the architect role across two tools to get competing views on a change. My focus is AI that is safe to put in front of customers: staged workflows, human-in-the-loop review of AI-drafted messages before they are sent, and infrastructure designed for HIPAA-regulated data.
 
@@ -22,9 +22,9 @@ Companies that want an AI agent or app built to streamline their operations. I c
 
 ## Selected work
 
-**RosieCare: patient engagement platform for psychotherapy practices** (founder and product architect, developed with The Flatiron Center for Psychotherapy)
+**RosieCare: multi-tenant SaaS patient engagement platform for psychotherapy practices** (founder and product architect, developed with The Flatiron Center for Psychotherapy)
 
-- Multi-tenant SaaS, in beta with group practices, that captures patient inquiries by email, phone, and web form, drafts stage-appropriate outreach, and runs follow-up sequences.
+- Built for group practices: captures patient inquiries by email, phone, and web form, drafts stage-appropriate outreach, and runs follow-up sequences.
 - Human in the loop: every AI-drafted patient message is reviewed by a clinician before sending, through a one-tap mobile web flow.
 - Nine-stage patient journey across three phases (first outreach, re-engagement, appointments), with each practice choosing who speaks at each stage (director, coordinator or treating therapist), role-based permissions, inbound email pipeline and SMS messaging.
 - Linked to the practice's EHR (SimplePractice) through a dedicated team member account: it detects booked consults from the practice calendar, offers appointment times only from each therapist's verified calendar availability, and hands the patient over at the first regular session. Deeper EHR integrations are on the roadmap.

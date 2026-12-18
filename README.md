@@ -20,6 +20,15 @@ I come to this as an operator. I founded Wellspring Suites, which matches therap
 
 Companies that want an AI agent or app built to streamline their operations. I can work directly with owners and management to agree the brief and framework, or sit with non-technical teams such as sales and operations to map their process and automate it.
 
+## How I can help
+
+1. **You have an idea for an AI product or SaaS app.** I'll help you shape it, then build it, deploy it and run it — from multi-agent systems to multi-tenant SaaS, as I did with RosieRE and RosieCare.
+2. **Your AI-built app or automation is stuck.** It works in the demo but breaks with real users, or you're not sure it's safe to put in front of customers. I'll find what's breaking, fix what the AI couldn't, and add the checks that keep it working: human review where it matters, tracing and tests.
+3. **You've outgrown Make, n8n or Zapier.** I'll move your workflows onto custom code you own, as I did taking RosieRE off Make.com, for a fixed price agreed up front.
+4. **You want an AI agent on top of the tools you already run.** Intake, follow-ups, scheduling, reporting, built on your CRM, email and calendar, with a person approving anything that goes to a customer.
+
+**Start with a free 30-minute call.** Afterwards you get a written plan: what to build first, the stack, a budget range and a timeline.
+
 ## Selected work
 
 **RosieCare: multi-tenant SaaS patient engagement platform for psychotherapy practices** (founder and product architect, developed with The Flatiron Center for Psychotherapy)
@@ -55,7 +64,7 @@ Companies that want an AI agent or app built to streamline their operations. I c
 
 ## Availability
 
-5–20 hours per week, flexible-term engagements, 1099. New York (Eastern Time), remote or on-site in NYC. Happy to start with a free review of your current setup.
+5–20 hours per week, flexible-term engagements, 1099. New York (Eastern Time), remote or on-site in NYC.
 
 ## Links
 

@@ -27,7 +27,7 @@ Companies that want an AI agent or app built to streamline their operations. I c
 3. **You've outgrown Make, n8n or Zapier.** I'll move your workflows onto custom code you own, as I did taking RosieRE off Make.com, for a fixed price agreed up front.
 4. **You want an AI agent on top of the tools you already run.** Intake, follow-ups, scheduling, reporting, built on your CRM, email and calendar, with a person approving anything that goes to a customer.
 
-**Start with a free 30-minute call.** Afterwards you get a written plan: what to build first, the stack, a budget range and a timeline.
+**Start with a free 30-minute call.** Send me a line about what you're building, and if it's a fit we'll set a time. Afterwards you get a written plan: what to build first, the stack, a budget range and a timeline.
 
 ## Selected work
 

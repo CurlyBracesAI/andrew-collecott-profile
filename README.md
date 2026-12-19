@@ -1,6 +1,6 @@
 # Consulting Profile
 
-Dec 1, 2026 · @Andrew Collecott
+Dec 19, 2026 · @Andrew Collecott
 
 ## Headline
 
@@ -27,7 +27,7 @@ Companies that want an AI agent or app built to streamline their operations. I c
 3. **You've outgrown Make, n8n or Zapier.** I'll move your workflows onto custom code you own, as I did taking RosieRE off Make.com.
 4. **You want an AI agent on top of the tools you already run.** Intake, follow-ups, scheduling, reporting, built on your CRM, email and calendar, with a person approving anything that goes to a customer.
 
-**Start with a free 30-minute call.** Send me a line about what you're building, and if it's a fit we'll set a time. Afterwards you get a written plan: what to build first, the stack, an estimate in hours and a timeline.
+**Free review to start.** Send me what you're building or what's stuck. If it's a fit, I'll look at it and come back with a written plan: what to build first, the stack, an estimate in hours and a timeline.
 
 ## Selected work
 

@@ -10,7 +10,7 @@ AI Product Builder and Operator | AI agents and SaaS apps that streamline busine
 
 I design and ship AI agents and applications that sit on top of, and alongside, the tools a business already runs. I have built several multi-agent apps from scratch, including a multi-tenant SaaS platform, taking each from initial concept through architecture, deployment, and daily operation.
 
-I build with AI coding agents under a spec-driven process. I write the specifications, architecture, and decision records, the agents write the code, and I test, deploy, and operate the result. I run a small team of AI agents with defined roles (an architect that audits and reviews, a developer that implements, an interface developer and a planning assistant), working through a shared handoff log with written approvals, independent, adversarial review and saved regression tests before anything is released. I often run the architect role across two tools to get competing views on a change. My focus is AI that is safe to put in front of customers: staged workflows, human-in-the-loop review of AI-drafted messages before they are sent, and infrastructure designed for HIPAA-regulated data.
+I build with AI coding agents under a spec-driven process. I write the specifications, architecture, and decision records, the agents write the code, and I test, deploy, and operate the result. I run a small team of AI agents with defined roles (an architect that audits and reviews, a developer that implements, an interface developer and a planning assistant), working through a shared handoff log with written approvals, independent, adversarial review and saved regression tests before anything is released. It runs as an adversarial multi-agent loop: agents build and review each other's work until it passes, and I approve what goes live. I often run the architect role across two tools to get competing views on a change. My focus is AI that is safe to put in front of customers: staged workflows, human-in-the-loop review of AI-drafted messages before they are sent, and infrastructure designed for HIPAA-regulated data.
 
 I work across both low-code and custom code, and I specialise in moving businesses from one to the other — taking agents and applications off low-code and AI-builder tools like Make, n8n, Zapier, Replit and Lovable and onto custom Python/TypeScript, as I did moving RosieRE from a Make.com automation to a custom TypeScript system.
 
@@ -83,7 +83,7 @@ Companies that want an AI agent or app built to streamline their operations. I c
 
 Dec 17, 2026 · Andrew Collecott
 
-I build production AI apps and agents by directing a small team of AI coding agents, each with a defined role, under written rules, approvals and independent, adversarial review. I decide what gets built and what goes live; the agents write and check the code.
+I build production AI apps and agents by directing a small team of AI coding agents, each with a defined role, under written rules, approvals and independent, adversarial review. It runs as an adversarial multi-agent loop: agents build and review each other's work until it passes, and I decide what gets built and approve what goes live.
 
 When speed matters I start in low-code and AI-builder tools such as Make, n8n and Replit, then move the work onto custom code through this same process once it outgrows them.
 

@@ -2,7 +2,7 @@
 
 Dec 17, 2026 · Andrew Collecott
 
-I build production AI apps and agents by directing a small team of AI coding agents, each with a defined role, under written rules, approvals and independent, adversarial review. I decide what gets built and what goes live; the agents write and check the code.
+I build production AI apps and agents by directing a small team of AI coding agents, each with a defined role, under written rules, approvals and independent, adversarial review. It runs as an adversarial multi-agent loop: agents build and review each other's work until it passes, and I decide what gets built and approve what goes live.
 
 When speed matters I start in low-code and AI-builder tools such as Make, n8n and Replit, then move the work onto custom code through this same process once it outgrows them.
 

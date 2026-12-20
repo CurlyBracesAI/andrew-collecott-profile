@@ -2,6 +2,11 @@
 
 Dec 19, 2026 · @Andrew Collecott
 
+> **TL;DR**
+> - **What I migrate:** Make, n8n and Zapier workflows that have outgrown low-code — rebuilt as production Python/TypeScript agents and SaaS apps.
+> - **Live proof:** RosieRE (~15 agents on Pipedrive, ~30 hrs/wk saved) and RosieCare (HIPAA-regulated multi-tenant SaaS for therapy practices).
+> - **How to start:** a free review → written plan, or a two-week migration sprint.
+
 ## Headline
 
 AI Product Builder and Operator | AI agents and SaaS apps that streamline business operations | CRM and workflow automation, any industry
@@ -27,7 +32,7 @@ Companies that want an AI agent or app built to streamline their operations. I c
 3. **You've outgrown Make, n8n or Zapier.** I'll move your workflows onto custom code you own, as I did taking RosieRE off Make.com.
 4. **You want an AI agent on top of the tools you already run.** Intake, follow-ups, scheduling, reporting, built on your CRM, email and calendar, with a person approving anything that goes to a customer.
 
-**Free review to start.** Send me what you're building or what's stuck. If it's a fit, I'll look at it and come back with a written plan: what to build first, the stack, an estimate in hours and a timeline.
+**Free review to start.** Send me what you're building or what's stuck. If it's a fit, I'll look at it and come back with a written plan: what to build first, the stack, an estimate in hours and a timeline. **Or start with a two-week migration sprint:** I take the one Make/n8n workflow that breaks most often and rebuild it in production TypeScript — tests, tracing and version control included — with an hours estimate up front.
 
 ## Selected work
 

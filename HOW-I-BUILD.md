@@ -27,12 +27,12 @@ Each agent has one job and limits on what it may change.
 | Owner | Me | Decides what is built, what clients see and what goes live |  |
 | Planning assistant | Hermes (DeepSeek), ChatGPT, Claude | Helps me set priorities and briefs the architect | Act on its own |
 | Architect | Codex (also Cowork) | Audits, designs, writes handoffs, reviews every change | Edit app code unless I assign it |
-| Developer | Claude Code, Cline (VS Code) — DeepSeek double-checks the code | Builds, tests and releases approved work | Expand its own access or edit its own rules |
+| Developer | Claude Code, Cline (VS Code), with DeepSeek double-checking the code | Builds, tests and releases approved work | Expand its own access or edit its own rules |
 | Interface developer | Cursor, Replit (start), v0 Vercel | Visual and layout work | Change behaviour outside its brief |
 
 The agents coordinate through a shared work log. Every finding, approval, handoff and result is recorded there, so I never relay messages between them.
 
-Tools shift with the job. I often run the architect role across two tools — Codex and Cowork — so I get alternative, competing architect views before a change moves forward. The roles stay fixed; the tools behind them vary.
+Tools shift with the job. I often run the architect role across two tools, Codex and Cowork, so I get alternative, competing architect views before a change moves forward. The roles stay fixed; the tools behind them vary.
 
 ## Rules that keep it safe
 

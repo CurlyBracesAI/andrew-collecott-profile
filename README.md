@@ -3,7 +3,7 @@
 Dec 19, 2026 · @Andrew Collecott
 
 > **TL;DR**
-> - **What I migrate:** Make, n8n and Zapier workflows that have outgrown low-code — rebuilt as production Python/TypeScript agents and SaaS apps.
+> - **What I migrate:** I rebuild Make, n8n and Zapier workflows that have outgrown low-code as production Python/TypeScript agents and SaaS apps.
 > - **Live proof:** RosieRE (~15 agents on Pipedrive, ~30 hrs/wk saved) and RosieCare (HIPAA-regulated multi-tenant SaaS for therapy practices).
 > - **How to start:** a free review → written plan, or a two-week migration sprint.
 
@@ -17,7 +17,7 @@ I design and ship AI agents and applications that sit on top of, and alongside, 
 
 I build with AI coding agents under a spec-driven process. I write the specifications, architecture, and decision records, the agents write the code, and I test, deploy, and operate the result. I run a small team of AI agents with defined roles (an architect that audits and reviews, a developer that implements, an interface developer and a planning assistant), working through a shared handoff log with written approvals, independent, adversarial review and saved regression tests before anything is released. It runs as an adversarial multi-agent loop: agents build and review each other's work until it passes, and I approve what goes live. I often run the architect role across two tools to get competing views on a change. My focus is AI that is safe to put in front of customers: staged workflows, human-in-the-loop review of AI-drafted messages before they are sent, and infrastructure designed for HIPAA-regulated data.
 
-I work across both low-code and custom code, and I specialise in moving businesses from one to the other — taking agents and applications off low-code and AI-builder tools like Make, n8n, Zapier, Replit and Lovable and onto custom Python/TypeScript, as I did moving RosieRE from a Make.com automation to a custom TypeScript system.
+I work across both low-code and custom code, and I specialise in moving businesses from one to the other by taking agents and applications off low-code and AI-builder tools like Make, n8n, Zapier, Replit and Lovable and onto custom Python/TypeScript, as I did moving RosieRE from a Make.com automation to a custom TypeScript system.
 
 I come to this as an operator. I founded Wellspring Suites, which matches therapists and wellness professionals with office space from a network of over 100 partner suites across New York, and have run it since 2020. AI agents now handle its client onboarding, shortlist reports, introductions, tour scheduling, and follow-ups. I built these systems to solve problems in my own businesses and those of my clients.
 
@@ -27,12 +27,12 @@ Companies that want an AI agent or app built to streamline their operations. I c
 
 ## How I can help
 
-1. **You have an idea for an AI product or SaaS app.** I'll help you shape it, then build it, deploy it and run it — from multi-agent systems to multi-tenant SaaS, as I did with RosieRE and RosieCare.
+1. **You have an idea for an AI product or SaaS app.** I'll help you shape it, then build it, deploy it and run it. I did this with RosieRE, a multi-agent system, and RosieCare, a multi-tenant SaaS app.
 2. **Your AI-built app or automation is stuck.** It works in the demo but breaks with real users, or you're not sure it's safe to put in front of customers. I'll find what's breaking, fix what the AI couldn't, and add the checks that keep it working: human review where it matters, tracing and tests.
 3. **You've outgrown Make, n8n or Zapier.** I'll move your workflows onto custom code you own, as I did taking RosieRE off Make.com.
 4. **You want an AI agent on top of the tools you already run.** Intake, follow-ups, scheduling, reporting, built on your CRM, email and calendar, with a person approving anything that goes to a customer.
 
-**Free review to start.** Send me what you're building or what's stuck. If it's a fit, I'll look at it and come back with a written plan: what to build first, the stack, an estimate in hours and a timeline. **Or start with a two-week migration sprint:** I take the one Make/n8n workflow that breaks most often and rebuild it in production TypeScript — tests, tracing and version control included — with an hours estimate up front.
+**Free review to start.** Send me what you're building or what's stuck. If it's a fit, I'll look at it and come back with a written plan: what to build first, the stack, an estimate in hours and a timeline. **Or start with a two-week migration sprint:** I take the one Make/n8n workflow that breaks most often and rebuild it in production TypeScript, with tests, tracing and version control. I estimate the hours up front.
 
 ## Selected work
 
@@ -45,7 +45,7 @@ Companies that want an AI agent or app built to streamline their operations. I c
 - Secure patient portal: therapist-to-patient messaging through a private link with no patient login, messages encrypted at rest, a full audit trail, and no AI access to the conversation.
 - Designed for HIPAA-regulated data: runs on AWS under a signed BAA, with an encrypted, private-network database, AI inference through AWS Bedrock, and a single privacy gate in front of every AI call.
 
-**RosieRE: AI onboarding agent for Wellspring Suites** (founder and builder) — a platform consisting of about 15 AI agents, each automating one stage of the client onboarding journey.
+**RosieRE: AI onboarding agent for Wellspring Suites** (founder and builder). The platform runs about 15 AI agents, each automating one stage of the client onboarding journey.
 
 - Built on top of Pipedrive, replacing a Make.com low-code automation with custom TypeScript. Pipedrive is the first CRM supported, with others planned. It parses inquiries from web forms, email, voicemail, and SMS, screens about 100 partner listings with deterministic rules, then uses AI to rank the matches and draft a shortlist.
 - About 15 agents run the full pipeline: intake & shortlists, survey updates, shortlist-only regeneration, location-partner introductions, partner notifications, intro follow-ups, tours, tour follow-ups, triage reports, partner check-ins, morning follow-ups (update summaries → make decisions → write drafts), and three backlog-triage stages (introduced to owner, in conversation with owner, actively touring).
@@ -113,12 +113,12 @@ Each agent has one job and limits on what it may change.
 | Owner | Me | Decides what is built, what clients see and what goes live |  |
 | Planning assistant | Hermes (DeepSeek), ChatGPT, Claude | Helps me set priorities and briefs the architect | Act on its own |
 | Architect | Codex (also Cowork) | Audits, designs, writes handoffs, reviews every change | Edit app code unless I assign it |
-| Developer | Claude Code, Cline (VS Code) — DeepSeek double-checks the code | Builds, tests and releases approved work | Expand its own access or edit its own rules |
+| Developer | Claude Code, Cline (VS Code), with DeepSeek double-checking the code | Builds, tests and releases approved work | Expand its own access or edit its own rules |
 | Interface developer | Cursor, Replit (start), v0 Vercel | Visual and layout work | Change behaviour outside its brief |
 
 The agents coordinate through a shared work log. Every finding, approval, handoff and result is recorded there, so I never relay messages between them.
 
-Tools shift with the job. I often run the architect role across two tools — Codex and Cowork — so I get alternative, competing architect views before a change moves forward. The roles stay fixed; the tools behind them vary.
+Tools shift with the job. I often run the architect role across two tools, Codex and Cowork, so I get alternative, competing architect views before a change moves forward. The roles stay fixed; the tools behind them vary.
 
 ## Rules that keep it safe
 

@@ -2,7 +2,7 @@
 
 Dec 17, 2026 · Andrew Collecott
 
-I build production AI apps and agents by directing a small team of AI coding agents, each with a defined role, under written rules, approvals and independent, adversarial review. It runs as an adversarial multi-agent loop: agents build and review each other's work until it passes, and I decide what gets built and approve what goes live.
+I build production AI platforms and agents by directing a small team of AI coding agents, each with a defined role, under written rules, approvals and independent, adversarial review. It runs as an adversarial multi-agent loop: agents build and review each other's work until it passes, and I decide what gets built and approve what goes live.
 
 When speed matters I start in low-code and AI-builder tools such as Make, n8n and Replit, then move the work onto custom code through this same process once it outgrows them.
 
@@ -16,7 +16,7 @@ Every change follows the same path, and nothing skips a step.
 4. **A developer agent builds it.** It makes the change, adds tests and reports the cause, the change, the checks and what is still unproven.
 5. **The architect reviews independently.** It checks the actual changes and test results, not just the report, and sends back any corrections.
 6. **I approve the release.** Committing, deploying, live runs and sending messages each need my explicit approval.
-7. **It is checked live.** After deployment the app's health is confirmed, then the change is validated with test records before anyone calls it done.
+7. **It is checked live.** After deployment the system's health is confirmed, then the change is validated with test records before anyone calls it done.
 
 ## The team
 
@@ -26,7 +26,7 @@ Each agent has one job and limits on what it may change.
 | --- | --- | --- | --- |
 | Owner | Me | Decides what is built, what clients see and what goes live |  |
 | Planning assistant | Hermes (DeepSeek), ChatGPT, Claude | Helps me set priorities and briefs the architect | Act on its own |
-| Architect | Codex (also Cowork) | Audits, designs, writes handoffs, reviews every change | Edit app code unless I assign it |
+| Architect | Codex (also Cowork) | Audits, designs, writes handoffs, reviews every change | Edit application code unless I assign it |
 | Developer | Claude Code, Cline (VS Code), with DeepSeek double-checking the code | Builds, tests and releases approved work | Expand its own access or edit its own rules |
 | Interface developer | Cursor, Replit (start), v0 Vercel | Visual and layout work | Change behaviour outside its brief |
 

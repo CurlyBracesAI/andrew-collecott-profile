@@ -1,34 +1,35 @@
 # Consulting Profile
 
-Dec 19, 2026 · @Andrew Collecott
+Dec 21, 2026 · @Andrew Collecott
 
 > **TL;DR**
-> - **What I migrate:** I rebuild Make, n8n and Zapier workflows that have outgrown low-code as production Python/TypeScript agents and SaaS apps.
-> - **Live proof:** RosieRE (~15 agents on Pipedrive, ~30 hrs/wk saved) and RosieCare (HIPAA-regulated multi-tenant SaaS for therapy practices).
-> - **How to start:** a free review → written plan, or a two-week migration sprint.
+> - **Build from scratch.** Turn an idea, a messy business process, or an early prototype into a production AI agent or SaaS platform that automates work and fits the tools your team already uses.
+> - **Upgrade what you have.** If your product has outgrown Make, n8n, or Zapier, rebuild it in production Python or TypeScript so you can bring it to market and serve a large customer base.
+> - **See it in use.** RosieRE runs about 15 AI agents and saves Wellspring Suites about 30 hours a week. RosieCare, built for HIPAA-regulated data, helps therapy practices manage patient engagement, run nurture sequences, and track analytics over time.
+> - **Start with a free review and written plan.** If one workflow needs rebuilding, start with a two-week migration sprint.
 
 ## Headline
 
-AI Product Builder and Operator | AI agents and SaaS apps that streamline business operations | CRM and workflow automation, any industry
-
-## Summary
-
-I design and ship AI agents and applications that sit on top of, and alongside, the tools a business already runs. I have built several multi-agent apps from scratch, including a multi-tenant SaaS platform, taking each from initial concept through architecture, deployment, and daily operation.
-
-I build with AI coding agents under a spec-driven process. I write the specifications, architecture, and decision records, the agents write the code, and I test, deploy, and operate the result. I run a small team of AI agents with defined roles (an architect that audits and reviews, a developer that implements, an interface developer and a planning assistant), working through a shared handoff log with written approvals, independent, adversarial review and saved regression tests before anything is released. It runs as an adversarial multi-agent loop: agents build and review each other's work until it passes, and I approve what goes live. I often run the architect role across two tools to get competing views on a change. My focus is AI that is safe to put in front of customers: staged workflows, human-in-the-loop review of AI-drafted messages before they are sent, and infrastructure designed for HIPAA-regulated data.
-
-I work across both low-code and custom code, and I specialise in moving businesses from one to the other by taking agents and applications off low-code and AI-builder tools like Make, n8n, Zapier, Replit and Lovable and onto custom Python/TypeScript, as I did moving RosieRE from a Make.com automation to a custom TypeScript system.
-
-I come to this as an operator. I founded Wellspring Suites, which matches therapists and wellness professionals with office space from a network of over 100 partner suites across New York, and have run it since 2020. AI agents now handle its client onboarding, shortlist reports, introductions, tour scheduling, and follow-ups. I built these systems to solve problems in my own businesses and those of my clients.
+AI Product Builder and Operator | AI agents and SaaS platforms that streamline business operations | CRM and workflow automation, any industry
 
 ## Best fit
 
-Companies that want an AI agent or app built to streamline their operations. I can work directly with owners and management to agree the brief and framework, or sit with non-technical teams such as sales and operations to map their process and automate it.
+Companies that want an AI agent or platform built to streamline their operations. I can work directly with owners and management to agree the brief and framework, or sit with non-technical teams such as sales and operations to map their process and automate it.
+
+## Summary
+
+I design and ship AI agents and platforms that sit on top of, and alongside, the tools a business already runs. I have built several multi-agent systems from scratch, including a multi-tenant SaaS platform, taking each from initial concept through architecture, deployment, and daily operation.
+
+I build with AI coding agents under a spec-driven process. I write the specifications, architecture, and decision records, the agents write the code, and I test, deploy, and operate the result. I run a small team of AI agents with defined roles (an architect that audits and reviews, a developer that implements, an interface developer and a planning assistant), working through a shared handoff log with written approvals, independent, adversarial review and saved regression tests before anything is released. It runs as an adversarial multi-agent loop: agents build and review each other's work until it passes, and I approve what goes live. I often run the architect role across two tools to get competing views on a change. My focus is AI that is safe to put in front of customers: staged workflows, human-in-the-loop review of AI-drafted messages before they are sent, and infrastructure designed for HIPAA-regulated data.
+
+I work across both low-code and custom code, and I specialise in moving businesses from one to the other by taking agents and platforms off low-code and AI-builder tools like Make, n8n, Zapier, Replit and Lovable and onto custom Python/TypeScript, as I did moving RosieRE from a Make.com automation to a custom TypeScript system.
+
+I come to this as an operator. I founded Wellspring Suites, which matches therapists and wellness professionals with office space from a network of over 100 partner suites across New York, and have run it since 2020. AI agents now handle its client onboarding, shortlist reports, introductions, tour scheduling, and follow-ups. I built these systems to solve problems in my own businesses and those of my clients.
 
 ## How I can help
 
-1. **You have an idea for an AI product or SaaS app.** I'll help you shape it, then build it, deploy it and run it. I did this with RosieRE, a multi-agent system, and RosieCare, a multi-tenant SaaS app.
-2. **Your AI-built app or automation is stuck.** It works in the demo but breaks with real users, or you're not sure it's safe to put in front of customers. I'll find what's breaking, fix what the AI couldn't, and add the checks that keep it working: human review where it matters, tracing and tests.
+1. **You have an idea for an AI product or SaaS platform.** I'll help you shape it, then build it, deploy it and run it. I did this with RosieRE, a multi-agent system, and RosieCare, a multi-tenant SaaS platform.
+2. **Your AI-built platform or automation is stuck.** It works in the demo but breaks with real users, or you're not sure it's safe to put in front of customers. I'll find what's breaking, fix what the AI couldn't, and add the checks that keep it working: human review where it matters, tracing and tests.
 3. **You've outgrown Make, n8n or Zapier.** I'll move your workflows onto custom code you own, as I did taking RosieRE off Make.com.
 4. **You want an AI agent on top of the tools you already run.** Intake, follow-ups, scheduling, reporting, built on your CRM, email and calendar, with a person approving anything that goes to a customer.
 
@@ -88,7 +89,7 @@ Companies that want an AI agent or app built to streamline their operations. I c
 
 Dec 17, 2026 · Andrew Collecott
 
-I build production AI apps and agents by directing a small team of AI coding agents, each with a defined role, under written rules, approvals and independent, adversarial review. It runs as an adversarial multi-agent loop: agents build and review each other's work until it passes, and I decide what gets built and approve what goes live.
+I build production AI platforms and agents by directing a small team of AI coding agents, each with a defined role, under written rules, approvals and independent, adversarial review. It runs as an adversarial multi-agent loop: agents build and review each other's work until it passes, and I decide what gets built and approve what goes live.
 
 When speed matters I start in low-code and AI-builder tools such as Make, n8n and Replit, then move the work onto custom code through this same process once it outgrows them.
 
@@ -102,7 +103,7 @@ Every change follows the same path, and nothing skips a step.
 4. **A developer agent builds it.** It makes the change, adds tests and reports the cause, the change, the checks and what is still unproven.
 5. **The architect reviews independently.** It checks the actual changes and test results, not just the report, and sends back any corrections.
 6. **I approve the release.** Committing, deploying, live runs and sending messages each need my explicit approval.
-7. **It is checked live.** After deployment the app's health is confirmed, then the change is validated with test records before anyone calls it done.
+7. **It is checked live.** After deployment the system's health is confirmed, then the change is validated with test records before anyone calls it done.
 
 ## The team
 
@@ -112,7 +113,7 @@ Each agent has one job and limits on what it may change.
 | --- | --- | --- | --- |
 | Owner | Me | Decides what is built, what clients see and what goes live |  |
 | Planning assistant | Hermes (DeepSeek), ChatGPT, Claude | Helps me set priorities and briefs the architect | Act on its own |
-| Architect | Codex (also Cowork) | Audits, designs, writes handoffs, reviews every change | Edit app code unless I assign it |
+| Architect | Codex (also Cowork) | Audits, designs, writes handoffs, reviews every change | Edit application code unless I assign it |
 | Developer | Claude Code, Cline (VS Code), with DeepSeek double-checking the code | Builds, tests and releases approved work | Expand its own access or edit its own rules |
 | Interface developer | Cursor, Replit (start), v0 Vercel | Visual and layout work | Change behaviour outside its brief |
 

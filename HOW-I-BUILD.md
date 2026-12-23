@@ -1,6 +1,6 @@
 # How I Build
 
-Dec 17, 2026 · Andrew Collecott
+Dec 23, 2026 · Andrew Collecott
 
 I build production AI platforms and agents by directing a small team of AI coding agents, each with a defined role, under written rules, approvals and independent, adversarial review. It runs as an adversarial multi-agent loop: agents build and review each other's work until it passes, and I decide what gets built and approve what goes live.
 
@@ -61,7 +61,7 @@ A passing test is not treated as proof that the result is right.
 - **Speed without shortcuts.** Agents do the typing; the review, testing and approval steps stay in place.
 - **You see what is happening.** Every decision and its reason is written down and can be shared with you.
 - **Your data stays protected.** Sensitive information stays out of logs and shared reports, and only reaches an AI model through an approved, controlled path.
-- **It keeps improving after launch.** The same process maintains and extends what I build, as it does for my own two products in daily use.
+- **It keeps improving after launch.** The same process maintains and extends what I build, as it does for my own products in daily use.
 
 This process runs RosieCare, an AI patient engagement platform for therapy practices, and RosieRE, the AI onboarding agent behind my own office-matching business.
 

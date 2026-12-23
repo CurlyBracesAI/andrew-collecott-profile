@@ -1,12 +1,12 @@
 # Consulting Profile
 
-Dec 21, 2026 · @Andrew Collecott
+Dec 23, 2026 · @Andrew Collecott
 
 > **TL;DR**
-> - **Build from scratch.** Turn an idea, a messy business process, or an early prototype into a production AI agent or SaaS platform that automates work and fits the tools your team already uses.
-> - **Upgrade what you have.** If your product has outgrown Make, n8n, or Zapier, rebuild it in production Python or TypeScript so you can bring it to market and serve a large customer base.
-> - **See it in use.** RosieRE runs about 15 AI agents and saves Wellspring Suites about 30 hours a week. RosieCare, built for HIPAA-regulated data, helps therapy practices manage patient engagement, run nurture sequences, and track analytics over time.
-> - **Start with a free review and written plan.** If one workflow needs rebuilding, start with a two-week migration sprint.
+> - **Build from scratch.** Turn an idea, a messy business process or an early prototype into a production AI agent or SaaS platform, as I did with RosieCare.
+> - **See it in use.** RosieCare, a multi-tenant healthcare SaaS platform built for HIPAA-regulated data, helps therapy practices manage patient engagement, run nurture sequences and track analytics over time.
+> - **Upgrade what you have.** If your product has outgrown Make, n8n or Zapier, I'll rebuild it in production Python or TypeScript, as I did with RosieRE, which runs 15 AI agents and saves Wellspring Suites 30 hours a week.
+> - **Start with a free review and written plan,** or a two-week migration sprint.
 
 ## Headline
 
@@ -46,15 +46,20 @@ I come to this as an operator. I founded Wellspring Suites, which matches therap
 - Secure patient portal: therapist-to-patient messaging through a private link with no patient login, messages encrypted at rest, a full audit trail, and no AI access to the conversation.
 - Designed for HIPAA-regulated data: runs on AWS under a signed BAA, with an encrypted, private-network database, AI inference through AWS Bedrock, and a single privacy gate in front of every AI call.
 
-**RosieRE: AI onboarding agent for Wellspring Suites** (founder and builder). The platform runs about 15 AI agents, each automating one stage of the client onboarding journey.
+**RosieRE: AI onboarding agent for Wellspring Suites** (founder and builder). The platform runs 15 AI agents, each automating one stage of the client onboarding journey.
 
-- Built on top of Pipedrive, replacing Make.com and n8n low-code automations with custom TypeScript. Pipedrive is the first CRM supported, with others planned. It parses inquiries from web forms, email, voicemail, and SMS, screens about 100 partner listings with deterministic rules, then uses AI to rank the matches and draft a shortlist.
-- About 15 agents run the full pipeline: intake & shortlists, survey updates, shortlist-only regeneration, location-partner introductions, partner notifications, intro follow-ups, tours, tour follow-ups, triage reports, partner check-ins, morning follow-ups (update summaries → make decisions → write drafts), and three backlog-triage stages (introduced to owner, in conversation with owner, actively touring).
+- Built on top of Pipedrive, replacing Make.com and n8n low-code automations with custom TypeScript. Pipedrive is the first CRM supported, with others planned. It parses inquiries from web forms, email, voicemail, and SMS, screens 100+ partner listings with deterministic rules, then uses AI to rank the matches and draft a shortlist.
+- 15 agents run the full pipeline: intake & shortlists, survey updates, shortlist-only regeneration, location-partner introductions, partner notifications, intro follow-ups, tours, tour follow-ups, triage reports, partner check-ins, morning follow-ups (update summaries → make decisions → write drafts), and three backlog-triage stages (introduced to owner, in conversation with owner, actively touring).
 - A three-step daily follow-up workflow: Rosie keeps a saved summary of each active client's full history, decides office by office whether to contact the client, the owner, both or nobody, then writes one consolidated email and text per person.
 - Human in the loop: only the first-touch welcome sends automatically. Everything after that is saved as an unsent draft that I review, edit, and send one at a time.
 - Safeguards built in: sender identity is never guessed, partners see only their own locations, recipients are re-verified before sending, and a failed step holds the draft instead of sending it.
 - Claude models chosen per task (extraction, ranking, decisions and drafting), with every call traced in Langfuse for audit and cost tracking, and each confirmed drafting fault saved as a regression test.
-- In daily use, saving about 30 hours of manual work a week.
+- In daily use, saving 30 hours of manual work a week.
+
+**WhoDidntOpen: proof of message for healthcare providers**
+
+- For time-sensitive patient emails: a simple daily email shows who hasn't opened a message, then drafts the follow-up.
+- Built for HIPAA-regulated data.
 
 ## Currently building
 
@@ -87,7 +92,7 @@ I come to this as an operator. I founded Wellspring Suites, which matches therap
 
 # How I Build
 
-Dec 17, 2026 · Andrew Collecott
+Dec 23, 2026 · Andrew Collecott
 
 I build production AI platforms and agents by directing a small team of AI coding agents, each with a defined role, under written rules, approvals and independent, adversarial review. It runs as an adversarial multi-agent loop: agents build and review each other's work until it passes, and I decide what gets built and approve what goes live.
 
@@ -148,7 +153,7 @@ A passing test is not treated as proof that the result is right.
 - **Speed without shortcuts.** Agents do the typing; the review, testing and approval steps stay in place.
 - **You see what is happening.** Every decision and its reason is written down and can be shared with you.
 - **Your data stays protected.** Sensitive information stays out of logs and shared reports, and only reaches an AI model through an approved, controlled path.
-- **It keeps improving after launch.** The same process maintains and extends what I build, as it does for my own two products in daily use.
+- **It keeps improving after launch.** The same process maintains and extends what I build, as it does for my own products in daily use.
 
 This process runs RosieCare, an AI patient engagement platform for therapy practices, and RosieRE, the AI onboarding agent behind my own office-matching business.
 

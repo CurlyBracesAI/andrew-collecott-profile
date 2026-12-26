@@ -100,7 +100,7 @@ When speed matters I start in low-code and AI-builder tools such as Make, n8n an
 
 ## How a change moves
 
-Every change follows the same path, and nothing skips a step.
+Not every change needs the whole sequence. Where a change starts and ends depends on its size and risk: a large, risky change enters at the top and runs every step, while a small, low-risk change enters partway — skipping the early planning and audit — and exits sooner, after a quick review and approval.
 
 1. **I decide the outcome.** A business problem, stated in plain English, with the result I expect.
 2. **A planning agent turns it into a brief.** It records what we agreed and hands it on as a direction, not a rigid recipe.
@@ -126,6 +126,8 @@ Each agent has one job and limits on what it may change.
 The agents coordinate through various shared markdown files. Every finding, approval, handoff and result is recorded there, so I never relay messages between them.
 
 Tools shift with the job. I often run alternative tools to get competing views at each stage before a change moves forward. The roles stay fixed; the tools behind them vary.
+
+Interface work runs through the same sequence. When a change touches the screen, the Interface Developer builds the visual part within the build step and hands it to the Developer to wire up, then it goes through the same review and approval as any other change.
 
 ## Rules that keep it safe
 

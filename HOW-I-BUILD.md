@@ -33,7 +33,7 @@ Each agent has one job and limits on what it may change.
 
 The agents coordinate through various shared markdown files. Every finding, approval, handoff and result is recorded there, so I never relay messages between them.
 
-Tools shift with the job. I often run the architect role across two tools, Codex and Cowork, so I get alternative, competing architect views before a change moves forward. The roles stay fixed; the tools behind them vary.
+Tools shift with the job. I often run alternative tools to get competing views at each stage before a change moves forward. The roles stay fixed; the tools behind them vary.
 
 ## Rules that keep it safe
 

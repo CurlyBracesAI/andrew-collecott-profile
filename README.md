@@ -110,6 +110,8 @@ Not every change needs the whole sequence. Where a change starts and ends depend
 6. **I approve the release.** Committing, deploying, live runs and sending messages each need my explicit approval.
 7. **It is checked live.** After deployment the system's health is confirmed, then the change is validated with test records before anyone calls it done.
 
+I keep the process light. The full sequence, the whole team and the competing views are only for material changes; smaller work runs a shorter path, the review scales to the risk, and the shared notes are trimmed once they grow — so the process never becomes heavier than the work itself.
+
 ## The team
 
 Each agent has one job and limits on what it may change.

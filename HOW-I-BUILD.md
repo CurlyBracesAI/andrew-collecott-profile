@@ -2,7 +2,7 @@
 
 Dec 23, 2026 · Andrew Collecott
 
-I build production AI platforms and agents by directing a small team of AI coding agents, each with a defined role, under written rules, approvals and independent, adversarial review. It runs as an adversarial multi-agent loop: agents build and review each other's work until it passes, and I decide what gets built and approve what goes live.
+I build production AI platforms and agents by directing a small team of AI coding agents, each with a defined role, under written rules, approvals and independent, adversarial review. It runs as an adversarial multi-agent loop: a custom flow that passes work through the build process, each step uses critical analysis before passing onto the next. I decide what gets built and approve what goes live.
 
 When speed matters I start in low-code and AI-builder tools such as Make, n8n and Replit, then move the work onto custom code through this same process once it outgrows them.
 
@@ -25,10 +25,11 @@ Each agent has one job and limits on what it may change.
 | Role | Tool | Does | Cannot |
 | --- | --- | --- | --- |
 | Owner | Me | Decides what is built, what clients see and what goes live |  |
-| Planning assistant | Hermes (DeepSeek), ChatGPT, Claude | Helps me set priorities and briefs the architect | Act on its own |
-| Architect | Codex (also Cowork) | Audits, designs, writes handoffs, reviews every change | Edit application code unless I assign it |
-| Developer | Claude Code, Cline (VS Code), with DeepSeek double-checking the code | Builds, tests and releases approved work | Expand its own access or edit its own rules |
-| Interface developer | Cursor, Replit (start), v0 Vercel | Visual and layout work | Change behaviour outside its brief |
+| Planning assistant | Hermes (DeepSeek) | Helps me set priorities and briefs the architect | Act on its own |
+| Architect | Codex (ChatGPT), alt Cowork (Claude) | Audits, designs, writes handoffs, reviews every change | Edit application code unless I assign it |
+| Developer | Claude Code, alt Cline (VS Code, DeepSeek) | Builds, tests and releases approved work | Expand its own access or edit its own rules |
+| QA Engineer | OpenCode (Mistral) | Critically reviews each step's work before it passes to the next | Change the work it reviews |
+| Interface developer | Cursor (Composer 2.5), Replit (initial UI), alt v0 Vercel | Visual and layout work | Change behaviour outside its brief |
 
 The agents coordinate through a shared work log. Every finding, approval, handoff and result is recorded there, so I never relay messages between them.
 

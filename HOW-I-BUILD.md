@@ -31,7 +31,7 @@ Each agent has one job and limits on what it may change.
 | QA Engineer | OpenCode (Mistral) | Critically reviews each step's work before it passes to the next | Change the work it reviews |
 | Interface developer | Cursor (Composer 2.5), Replit (initial UI), alt v0 Vercel | Visual and layout work | Change behaviour outside its brief |
 
-The agents coordinate through a shared work log. Every finding, approval, handoff and result is recorded there, so I never relay messages between them.
+The agents coordinate through various shared markdown files. Every finding, approval, handoff and result is recorded there, so I never relay messages between them.
 
 Tools shift with the job. I often run the architect role across two tools, Codex and Cowork, so I get alternative, competing architect views before a change moves forward. The roles stay fixed; the tools behind them vary.
 

@@ -106,7 +106,7 @@ Every change follows the same path, and nothing skips a step.
 2. **A planning agent turns it into a brief.** It records what we agreed and hands it on as a direction, not a rigid recipe.
 3. **An architect agent audits first.** It reads the current code, specs and past decisions, finds the root cause and writes a handoff. It can push back if the evidence points elsewhere.
 4. **A developer agent builds it.** It makes the change, adds tests and reports the cause, the change, the checks and what is still unproven.
-5. **The architect reviews independently.** It checks the actual changes and test results, not just the report, and sends back any corrections.
+5. **The QA engineer reviews independently.** It checks the actual changes and test results, not just the report, and sends back any corrections.
 6. **I approve the release.** Committing, deploying, live runs and sending messages each need my explicit approval.
 7. **It is checked live.** After deployment the system's health is confirmed, then the change is validated with test records before anyone calls it done.
 

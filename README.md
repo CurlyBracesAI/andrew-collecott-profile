@@ -1,6 +1,6 @@
 # Consulting Profile
 
-Dec 23, 2026 · @Andrew Collecott
+Dec 27, 2026 · @Andrew Collecott
 
 > **TL;DR**
 > - **Build from scratch.** Turn an idea, a messy business process or an early prototype into a production AI agent or SaaS platform, as I did with RosieCare.
@@ -20,7 +20,9 @@ Companies and startups that want an AI agent or platform built to streamline the
 
 I design and ship AI agents and platforms that sit on top of, and alongside, tools a business already runs. I have also built several multi-agent systems from scratch, including a multi-tenant SaaS platform, taking each from initial concept through architecture, deployment, and daily operation.
 
-I build with AI coding agents under a spec-driven process. I write the specifications, architecture, and decision records, the agents write the code, and I test, deploy, and operate the result. I run a small team of AI agents with defined roles (an architect that audits and reviews, a developer that implements, an interface developer and a planning assistant), working through a shared handoff log with written approvals, independent, adversarial review and saved regression tests before anything is released. It runs as an adversarial multi-agent loop: agents build and review each other's work until it passes, and I approve what goes live. I often run the architect role across multiple tools to get competing views on a change. My focus is AI that is safe to put in front of customers: staged workflows, human-in-the-loop review of AI-drafted messages before they are sent, and infrastructure designed for HIPAA-regulated data.
+I’ve also built my own **adversarial multi-agent loop** for developing these systems. Different AI agents plan, build and independently check the work. They challenge each other’s decisions, find weaknesses and send work back for correction until it passes review and testing. I direct the process, settle disagreements and approve what goes live.
+
+This is how I take a business idea through design, building, testing and daily operation. The process also lets me keep improving systems already in use, with each confirmed fault becoming a test against the same mistake happening again.
 
 I work across both low-code and custom code, and I specialize in moving businesses from one to the other by taking agents and platforms off low-code and AI-builder tools like Make, n8n, Zapier, Replit and Lovable and onto custom Python/TypeScript, as I did moving RosieRE from Make.com and n8n automations to a custom TypeScript system.
 
@@ -46,7 +48,7 @@ I come to this as an operator. I've been building automated workflows for six ye
 - Secure patient portal: therapist-to-patient messaging through a private link with no patient login, messages encrypted at rest, a full audit trail, and no AI access to the conversation.
 - Designed for HIPAA-regulated data: runs on AWS under a signed BAA, with an encrypted, private-network database, AI inference through AWS Bedrock, and a single privacy gate in front of every AI call.
 
-**RosieRE: AI onboarding agent for Wellspring Suites** (founder and builder). The platform runs 15 AI agents, each automating one stage of the client onboarding journey.
+**[RosieRE: AI onboarding agent for Wellspring Suites](https://curlybracesai.github.io/rosiere-case-study/)** (founder and builder). The platform runs 15 AI agents, each automating one stage of the client onboarding journey.
 
 - Built on top of Pipedrive, replacing Make.com and n8n low-code automations with custom TypeScript. Pipedrive is the first CRM supported, with others planned. It parses inquiries from web forms, email, voicemail, and SMS, screens 100+ partner listings with deterministic rules, then uses AI to rank the matches and draft a shortlist.
 - 15 agents run the full pipeline: intake & shortlists, survey updates, shortlist-only regeneration, location-partner introductions, partner notifications, intro follow-ups, tours, tour follow-ups, triage reports, partner check-ins, morning follow-ups (update summaries → make decisions → write drafts), and three backlog-triage stages (introduced to owner, in conversation with owner, actively touring).
@@ -81,8 +83,9 @@ I come to this as an operator. I've been building automated workflows for six ye
 
 - LinkedIn: [linkedin.com/in/andrew-collecott-6b45931a](https://www.linkedin.com/in/andrew-collecott-6b45931a/)
 - RosieCare: [rosie.curlybraces.ai](https://rosie.curlybraces.ai/)
+- RosieRE: [Product case study](https://curlybracesai.github.io/rosiere-case-study/)
 - GitHub profile: [github.com/CurlyBracesAI/andrew-collecott-profile](https://github.com/CurlyBracesAI/andrew-collecott-profile)
-- How I Build: [HOW-I-BUILD.md](HOW-I-BUILD.md)
+- How I Build: [github.com/CurlyBracesAI/andrew-collecott-profile/blob/main/HOW-I-BUILD.md](https://github.com/CurlyBracesAI/andrew-collecott-profile/blob/main/HOW-I-BUILD.md)
 - Wellspring Suites: [wellspringsuites.com](https://www.wellspringsuites.com/)
 - WhoDidntOpen: [whodidntopen.curlybraces.ai](https://whodidntopen.curlybraces.ai/)
 - Curly Braces: [curlybraces.ai](https://curlybraces.ai/)
@@ -92,9 +95,11 @@ I come to this as an operator. I've been building automated workflows for six ye
 
 # How I Build
 
-Dec 23, 2026 · Andrew Collecott
+Dec 27, 2026 · Andrew Collecott
 
-I build production AI platforms and agents by directing a small team of AI coding agents, each with a defined role, under written rules, approvals and independent, adversarial review. It runs as an adversarial multi-agent loop: a custom flow that passes work through the build process, each step uses critical analysis before passing onto the next. I decide what gets built and approve what goes live.
+I’ve also built my own **adversarial multi-agent loop** for developing these systems. Different AI agents plan, build and independently check the work. They challenge each other’s decisions, find weaknesses and send work back for correction until it passes review and testing. I direct the process, settle disagreements and approve what goes live.
+
+This is how I take a business idea through design, building, testing and daily operation. The process also lets me keep improving systems already in use, with each confirmed fault becoming a test against the same mistake happening again.
 
 When speed matters I start in low-code and AI-builder tools such as Make, n8n and Replit, then move the work onto custom code through this same process once it outgrows them.
 
@@ -166,6 +171,7 @@ This process runs RosieCare, an AI patient engagement platform for therapy pract
 
 - LinkedIn: [linkedin.com/in/andrew-collecott-6b45931a](https://www.linkedin.com/in/andrew-collecott-6b45931a/)
 - RosieCare: [rosie.curlybraces.ai](https://rosie.curlybraces.ai/)
+- RosieRE: [Product case study](https://curlybracesai.github.io/rosiere-case-study/)
 - GitHub profile: [github.com/CurlyBracesAI/andrew-collecott-profile](https://github.com/CurlyBracesAI/andrew-collecott-profile)
 - Wellspring Suites: [wellspringsuites.com](https://www.wellspringsuites.com/)
 - WhoDidntOpen: [whodidntopen.curlybraces.ai](https://whodidntopen.curlybraces.ai/)

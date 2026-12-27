@@ -1,8 +1,10 @@
 # How I Build
 
-Dec 23, 2026 · Andrew Collecott
+Dec 27, 2026 · Andrew Collecott
 
-I build production AI platforms and agents by directing a small team of AI coding agents, each with a defined role, under written rules, approvals and independent, adversarial review. It runs as an adversarial multi-agent loop: a custom flow that passes work through the build process, each step uses critical analysis before passing onto the next. I decide what gets built and approve what goes live.
+I’ve also built my own **adversarial multi-agent loop** for developing these systems. Different AI agents plan, build and independently check the work. They challenge each other’s decisions, find weaknesses and send work back for correction until it passes review and testing. I direct the process, settle disagreements and approve what goes live.
+
+This is how I take a business idea through design, building, testing and daily operation. The process also lets me keep improving systems already in use, with each confirmed fault becoming a test against the same mistake happening again.
 
 When speed matters I start in low-code and AI-builder tools such as Make, n8n and Replit, then move the work onto custom code through this same process once it outgrows them.
 
@@ -74,6 +76,7 @@ This process runs RosieCare, an AI patient engagement platform for therapy pract
 
 - LinkedIn: [linkedin.com/in/andrew-collecott-6b45931a](https://www.linkedin.com/in/andrew-collecott-6b45931a/)
 - RosieCare: [rosie.curlybraces.ai](https://rosie.curlybraces.ai/)
+- RosieRE: [Product case study](https://curlybracesai.github.io/rosiere-case-study/)
 - GitHub profile: [github.com/CurlyBracesAI/andrew-collecott-profile](https://github.com/CurlyBracesAI/andrew-collecott-profile)
 - Wellspring Suites: [wellspringsuites.com](https://www.wellspringsuites.com/)
 - WhoDidntOpen: [whodidntopen.curlybraces.ai](https://whodidntopen.curlybraces.ai/)

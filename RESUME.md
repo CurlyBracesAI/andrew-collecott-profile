@@ -24,7 +24,7 @@ Design, build and operate AI agents and applications, owning discovery, product 
 
 - Built [RosieCare](https://rosie.curlybraces.ai/) with The Flatiron Center for Psychotherapy since January 2026: a multi-tenant healthcare SaaS platform for therapy practices, with clinician review of every AI-drafted patient message. Built for HIPAA-regulated data on AWS with AI inference through Bedrock.
 - Built [RosieRE](https://rosiere.curlybraces.ai/), a platform of 15 AI agents on Pipedrive, in daily use at Wellspring Suites. Replaced Make.com and n8n low-code automations with custom TypeScript. Automates client onboarding, matching and follow-up preparation, saving 30 hours of manual work a week.
-- Built [WhoDidntOpen](https://whodidntopen.curlybraces.ai/), a system for professional services firms that need proof of message for time-sensitive emails such as proposals, contracts and invoices. A simple daily email tells you who hasn't opened your email messages, then drafts the follow-up. HIPAA support offered if required.
+- Built [WhoDidntOpen](https://whodidntopen.curlybraces.ai/), which gives proof of message for the email your software sends, such as proposals, contracts and invoices. A simple daily email tells you who hasn't opened your email messages, then drafts the follow-up. HIPAA support offered if required.
 
 Work includes TypeScript, React, Node.js, PostgreSQL, AWS, CRM integrations, email and SMS workflows. I direct the build and own delivery; AI coding agents write the code.
 

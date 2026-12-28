@@ -20,9 +20,9 @@ Companies and startups that want an AI agent or platform built to streamline the
 
 I design and ship AI agents and platforms that sit on top of, and alongside, tools a business already runs. I have also built several multi-agent systems from scratch, including a multi-tenant SaaS platform, taking each from initial concept through architecture, deployment, and daily operation.
 
-I’ve also built my own **adversarial multi-agent loop** for developing these systems. Different AI agents plan, build and independently check the work. They challenge each other’s decisions, find weaknesses and send work back for correction until it passes review and testing. I direct the process, settle disagreements and approve what goes live.
+I’ve also built my own **adversarial multi-agent loop** for developing these systems. Different AI agents plan, build and independently check the work. They challenge each other’s decisions, find weaknesses and send work back for correction until it passes review and testing. I direct the process, resolve conflicts and approve what goes live.
 
-This is how I take a business idea through design, building, testing and daily operation. The process also lets me keep improving systems already in use, with each confirmed fault becoming a test against the same mistake happening again.
+I work best directly with founders and startups, taking a business idea through the brief, design, build, testing and daily operation. The same process lets me improve systems already in use, with each confirmed fault becoming a test against the same mistake happening again.
 
 I work across both low-code and custom code, and I specialize in moving businesses from one to the other by taking agents and platforms off low-code and AI-builder tools like Make, n8n, Zapier, Replit and Lovable and onto custom Python/TypeScript, as I did moving RosieRE from Make.com and n8n automations to a custom TypeScript system.
 
@@ -97,9 +97,9 @@ I come to this as an operator. I've been building automated workflows for six ye
 
 Dec 27, 2026 · Andrew Collecott
 
-I’ve also built my own **adversarial multi-agent loop** for developing these systems. Different AI agents plan, build and independently check the work. They challenge each other’s decisions, find weaknesses and send work back for correction until it passes review and testing. I direct the process, settle disagreements and approve what goes live.
+I’ve also built my own **adversarial multi-agent loop** for developing these systems. Different AI agents plan, build and independently check the work. They challenge each other’s decisions, find weaknesses and send work back for correction until it passes review and testing. I direct the process, resolve conflicts and approve what goes live.
 
-This is how I take a business idea through design, building, testing and daily operation. The process also lets me keep improving systems already in use, with each confirmed fault becoming a test against the same mistake happening again.
+I work best directly with founders and startups, taking a business idea through the brief, design, build, testing and daily operation. The same process lets me improve systems already in use, with each confirmed fault becoming a test against the same mistake happening again.
 
 When speed matters I start in low-code and AI-builder tools such as Make, n8n and Replit, then move the work onto custom code through this same process once it outgrows them.
 

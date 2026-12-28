@@ -1,8 +1,6 @@
 {%- comment -%} Turns each "## Heading" of a Markdown file into a page section. {%- endcomment -%}
 {%- capture nl %}
 {% endcapture -%}
-{%- assign how_url = '/how-i-work/' | relative_url -%}
-{%- assign how_link = 'How I Work: [andrew.curlybraces.ai/how-i-work](' | append: how_url | append: ')' -%}
 {%- assign mark = nl | append: '## ' -%}
 {%- assign parts = include.src | split: mark -%}
 {%- for part in parts offset: 1 -%}
@@ -12,7 +10,7 @@
 <section class="sec" id="{{ heading | slugify }}">
 <h2>{{ heading }}</h2>
 <div class="body">
-{{ part | remove_first: lead | replace: 'How I Build: [github.com/CurlyBracesAI/andrew-collecott-profile/blob/main/HOW-I-BUILD.md](https://github.com/CurlyBracesAI/andrew-collecott-profile/blob/main/HOW-I-BUILD.md)', how_link | markdownify }}
+{{ part | remove_first: lead | markdownify }}
 </div>
 </section>
 {%- endunless -%}

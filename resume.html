@@ -6,12 +6,6 @@ permalink: /resume/
 id_class: resume
 ---
 {%- capture src %}{% include_relative RESUME.md %}{% endcapture -%}
-{%- capture profile %}{% include_relative README.md %}{% endcapture -%}
-{%- assign stack = profile | split: '## Stack used' | last | split: '## ' | first -%}
-{%- capture src %}{{ src }}
-
-## Stack used
-{{ stack }}{% endcapture -%}
 {%- assign intro = src | split: '## ' | first | remove_first: '# Andrew Collecott' -%}
 <div class="hero slim">
   <div>

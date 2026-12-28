@@ -53,7 +53,3 @@ Work includes Pipedrive, TypeScript, Node.js, PostgreSQL, LangChain, Claude mode
 ## Education
 
 Art & Design (Bachelor's degree), University of Suffolk
-
-## Availability
-
-5–20 hours per week, flexible-term engagements, 1099. New York (Eastern Time), remote or on-site in NYC.

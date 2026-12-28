@@ -6,7 +6,6 @@ id_class: profile
 {%- capture src %}{% include_relative README.md %}{% endcapture -%}
 {%- capture nl %}
 {% endcapture -%}
-{%- assign src = src | split: '<details>' | first -%}
 {%- assign headline = src | split: '## Headline' | last | split: '## ' | first | strip | split: ' | ' -%}
 {%- assign tldr = src | split: '**TL;DR**' | last | split: '## ' | first | replace: '> - ', '- ' -%}
 <div class="hero">

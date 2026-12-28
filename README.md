@@ -58,10 +58,10 @@ I come to this as an operator. I've been building automated workflows for six ye
 - Claude models chosen per task (extraction, ranking, decisions and drafting), with every call traced in Langfuse for audit and cost tracking, and each confirmed drafting fault saved as a regression test.
 - In daily use, saving 30 hours of manual work a week.
 
-**WhoDidntOpen: proof of message for healthcare providers**
+**WhoDidntOpen: proof of message for professional services**
 
-- For time-sensitive patient emails: a simple daily email shows who hasn't opened a message, then drafts the follow-up.
-- Built for HIPAA-regulated data.
+- For time-sensitive emails such as proposals, contracts and invoices: a simple daily email shows who hasn't opened a message, then drafts the follow-up.
+- HIPAA support offered if required.
 
 ## Currently building
 

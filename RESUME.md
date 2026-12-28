@@ -8,7 +8,7 @@ New York · [andrew.curlybraces.ai](https://andrew.curlybraces.ai/) · [LinkedIn
 
 ## Summary
 
-I design and ship AI agents and platforms that sit on top of, and alongside, the tools a business already runs.
+I build AI agents and platforms from scratch, taking them from your brief to a finished product. I can also build on top of the tools your business already runs.
 
 I’ve also built my own adversarial multi-agent loop for developing these systems. Different AI agents plan, build and independently check the work. They challenge each other’s decisions, find weaknesses and send work back for correction until it passes review and testing. I direct the process, resolve conflicts and approve what goes live.
 

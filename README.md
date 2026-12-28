@@ -18,11 +18,11 @@ Companies and startups that want an AI agent or platform built to streamline the
 
 ## Summary
 
-I design and ship AI agents and platforms that sit on top of, and alongside, tools a business already runs. I have also built several multi-agent systems from scratch, including a multi-tenant SaaS platform, taking each from initial concept through architecture, deployment, and daily operation.
+I build AI agents and platforms from scratch, taking them from your brief to a finished product. I can also build on top of the tools your business already runs. I've built several multi-agent systems this way, including a multi-tenant SaaS platform, taking each from initial concept through architecture, deployment, and daily operation.
 
 I’ve also built my own **adversarial multi-agent loop** for developing these systems. Different AI agents plan, build and independently check the work. They challenge each other’s decisions, find weaknesses and send work back for correction until it passes review and testing. I direct the process, resolve conflicts and approve what goes live.
 
-I work best directly with founders and startups, taking a business idea through the brief, design, build, testing and daily operation. The same process lets me improve systems already in use, with each confirmed fault becoming a test against the same mistake happening again.
+I work directly with founders, owners and their teams, taking a business idea through the brief, design, build, testing and daily operation. The same process lets me improve systems already in use, with each confirmed fault becoming a test against the same mistake happening again.
 
 I work across both low-code and custom code, and I specialize in moving businesses from one to the other by taking agents and platforms off low-code and AI-builder tools like Make, n8n, Zapier, Replit and Lovable and onto custom Python/TypeScript, as I did moving RosieRE from Make.com and n8n automations to a custom TypeScript system.
 

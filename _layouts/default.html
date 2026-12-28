@@ -17,14 +17,14 @@
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="top">
+{% unless page.id_class == 'home' %}<header class="top">
   <a class="name" href="{{ '/' | relative_url }}">Andrew Collecott</a>
   <nav aria-label="Main">
-    <a href="{{ '/' | relative_url }}"{% if page.id_class == 'profile' %} aria-current="page"{% endif %}>Consulting Profile</a>
-    <a href="{{ '/how-i-work/' | relative_url }}"{% if page.id_class == 'process' %} aria-current="page"{% endif %}>How I Work</a>
     <a href="{{ '/resume/' | relative_url }}"{% if page.id_class == 'resume' %} aria-current="page"{% endif %}>Résumé</a>
+    <a href="{{ '/consulting-profile/' | relative_url }}"{% if page.id_class == 'profile' %} aria-current="page"{% endif %}>Consulting Profile</a>
+    <a href="{{ '/how-i-work/' | relative_url }}"{% if page.id_class == 'process' %} aria-current="page"{% endif %}>How I Work</a>
   </nav>
-</header>
+</header>{% endunless %}
 <main id="main">
 {{ content }}
 </main>

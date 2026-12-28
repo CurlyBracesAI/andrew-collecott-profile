@@ -27,14 +27,12 @@ h1{font-size:clamp(36px,5.2vw,64px);line-height:1.05;letter-spacing:-.02em;margi
 .loop circle{fill:#fff}
 .loop .mid{fill:#fff;font-size:18px;font-weight:500}
 .loop .ok{fill:var(--ink);font-size:17px}
-.intro-page{min-height:calc(100vh - 100px);display:flex;flex-direction:column;justify-content:center;padding:clamp(36px,6vw,88px) var(--gut);background:var(--blue);color:#fff}
-.intro-page h1{margin-bottom:12px}
 .brief{max-width:58ch;margin:8px 0 0;font-size:18px}
-.groups{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px clamp(32px,6vw,96px);margin-top:clamp(32px,5vw,60px)}
-.groups h2{font-size:18px;color:var(--sun);padding-bottom:12px;border-bottom:2px solid var(--sun)}
+.groups{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px clamp(32px,6vw,96px);padding:clamp(32px,4.5vw,60px) var(--gut) clamp(40px,6vw,80px)}
+.groups h2{padding-bottom:14px;border-bottom:3px solid var(--sun)}
 .groups ul{list-style:none;margin:0;padding:0}
-.groups li{padding:12px 0;border-bottom:1px solid #ffffff40}
-.groups a{color:#fff;font:700 24px/1.3 "Space Grotesk",system-ui,sans-serif;text-decoration:none}
+.groups li{padding:12px 0;border-bottom:1px solid var(--line)}
+.groups a{font:700 24px/1.3 "Space Grotesk",system-ui,sans-serif;text-decoration:none}
 .groups a:hover{text-decoration:underline}
 .groups span{display:block;font-size:16px}
 .tldr{background:var(--soft);padding:clamp(28px,4vw,56px) var(--gut)}

@@ -1,0 +1,17 @@
+---
+layout: default
+title: How I Work | Andrew Collecott
+description: How Andrew Collecott builds production AI agents and platforms, with a team of AI agents, independent review and human approval.
+permalink: /how-i-work/
+id_class: process
+---
+{%- capture src %}{% include_relative HOW-I-BUILD.md %}{% endcapture -%}
+{%- assign intro = src | split: '## ' | first | split: 'Andrew Collecott' | last -%}
+<div class="hero">
+  <div>
+    <h1>How I Work</h1>
+    <div class="intro">{{ intro | markdownify }}</div>
+  </div>
+  {% include loop.html %}
+</div>
+{% include sections.html src=src %}

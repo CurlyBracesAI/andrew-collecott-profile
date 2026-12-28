@@ -1,0 +1,17 @@
+---
+layout: default
+title: Résumé | Andrew Collecott
+description: Résumé of Andrew Collecott, AI Product Builder and Operator, New York.
+permalink: /resume/
+id_class: resume
+---
+{%- capture src %}{% include_relative RESUME.md %}{% endcapture -%}
+{%- assign intro = src | split: '## ' | first | remove_first: '# Andrew Collecott' -%}
+<div class="hero slim">
+  <div>
+    <h1>Andrew Collecott</h1>
+    <div class="intro">{{ intro | markdownify }}</div>
+    <p class="acts"><a class="btn" href="{{ '/assets/Andrew-Collecott-Resume.pdf' | relative_url }}" download>Download PDF</a></p>
+  </div>
+</div>
+{% include sections.html src=src %}

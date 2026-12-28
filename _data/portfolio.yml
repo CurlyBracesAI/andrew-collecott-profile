@@ -1,0 +1,16 @@
+# Used by the Portfolio menu on every page and the Portfolio list on the front page.
+- name: CurlyBraces
+  url: https://curlybraces.ai/
+  about: Software development company
+- name: RosieCare
+  url: https://rosie.curlybraces.ai/
+  about: Patient engagement platform for therapy practices
+- name: RosieRE
+  url: https://rosiere.curlybraces.ai/
+  about: AI onboarding agent for Wellspring Suites
+- name: WhoDidntOpen
+  url: https://whodidntopen.curlybraces.ai/
+  about: Proof of message for healthcare providers
+- name: Wellspring Suites
+  url: https://www.wellspringsuites.com/
+  about: Office matching for therapists and wellness professionals

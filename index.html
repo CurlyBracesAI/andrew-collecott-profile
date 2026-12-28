@@ -22,11 +22,8 @@ id_class: home
   <section>
     <h2>Portfolio</h2>
     <ul>
-      <li><a href="https://curlybraces.ai/">CurlyBraces</a><span>Software development company</span></li>
-      <li><a href="https://rosie.curlybraces.ai/">RosieCare</a><span>Patient engagement platform for therapy practices</span></li>
-      <li><a href="https://rosiere.curlybraces.ai/">RosieRE</a><span>AI onboarding agent for Wellspring Suites</span></li>
-      <li><a href="https://whodidntopen.curlybraces.ai/">WhoDidntOpen</a><span>Proof of message for healthcare providers</span></li>
-      <li><a href="https://www.wellspringsuites.com/">Wellspring Suites</a><span>Office matching for therapists and wellness professionals</span></li>
+      {% for item in site.data.portfolio %}<li><a href="{{ item.url }}" target="_blank" rel="noopener">{{ item.name }}<span class="sr"> (opens in a new tab)</span></a><span>{{ item.about }}</span></li>
+      {% endfor %}
     </ul>
   </section>
 </div>

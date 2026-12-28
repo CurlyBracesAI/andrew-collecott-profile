@@ -17,14 +17,21 @@
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-{% unless page.id_class == 'home' %}<header class="top">
-  <a class="name" href="{{ '/' | relative_url }}">Andrew Collecott</a>
+<header class="top">
+  {% unless page.id_class == 'home' %}<a class="name" href="{{ '/' | relative_url }}">Andrew Collecott</a>{% endunless %}
   <nav aria-label="Main">
+    <a href="{{ '/' | relative_url }}"{% if page.id_class == 'home' %} aria-current="page"{% endif %}>Home</a>
     <a href="{{ '/resume/' | relative_url }}"{% if page.id_class == 'resume' %} aria-current="page"{% endif %}>Résumé</a>
     <a href="{{ '/consulting-profile/' | relative_url }}"{% if page.id_class == 'profile' %} aria-current="page"{% endif %}>Consulting Profile</a>
     <a href="{{ '/how-i-work/' | relative_url }}"{% if page.id_class == 'process' %} aria-current="page"{% endif %}>How I Work</a>
+    <details class="menu">
+      <summary>Portfolio</summary>
+      <ul>
+        {% for item in site.data.portfolio %}<li><a href="{{ item.url }}" target="_blank" rel="noopener">{{ item.name }}<span class="sr"> (opens in a new tab)</span></a></li>
+        {% endfor %}</ul>
+    </details>
   </nav>
-</header>{% endunless %}
+</header>
 <main id="main">
 {{ content }}
 </main>
@@ -32,5 +39,23 @@
   <span>Andrew Collecott, New York</span>
   <a href="https://www.linkedin.com/in/andrew-collecott-6b45931a/">LinkedIn</a>
 </footer>
+<script>
+(function () {
+  var menu = document.querySelector('.menu');
+  function close() { menu.open = false; }
+  document.addEventListener('click', function (e) {
+    if (!menu.contains(e.target) || e.target.closest('.menu a')) close();
+  });
+  menu.addEventListener('focusout', function (e) {
+    if (e.relatedTarget && !menu.contains(e.relatedTarget)) close();
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key !== 'Escape' || !menu.open) return;
+    var inside = menu.contains(document.activeElement);
+    close();
+    if (inside) menu.querySelector('summary').focus();
+  });
+})();
+</script>
 </body>
 </html>

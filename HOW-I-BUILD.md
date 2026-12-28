@@ -76,7 +76,7 @@ This process runs RosieCare, an AI patient engagement platform for therapy pract
 
 - LinkedIn: [linkedin.com/in/andrew-collecott-6b45931a](https://www.linkedin.com/in/andrew-collecott-6b45931a/)
 - RosieCare: [rosie.curlybraces.ai](https://rosie.curlybraces.ai/)
-- RosieRE: [Product case study](https://curlybracesai.github.io/rosiere-case-study/)
+- RosieRE: [Product case study](https://rosiere.curlybraces.ai/)
 - GitHub profile: [github.com/CurlyBracesAI/andrew-collecott-profile](https://github.com/CurlyBracesAI/andrew-collecott-profile)
 - Wellspring Suites: [wellspringsuites.com](https://www.wellspringsuites.com/)
 - WhoDidntOpen: [whodidntopen.curlybraces.ai](https://whodidntopen.curlybraces.ai/)

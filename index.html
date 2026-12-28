@@ -1,0 +1,22 @@
+---
+layout: default
+title: Andrew Collecott | AI Product Builder and Operator
+id_class: profile
+---
+{%- capture src %}{% include_relative README.md %}{% endcapture -%}
+{%- capture nl %}
+{% endcapture -%}
+{%- assign src = src | split: '<details>' | first -%}
+{%- assign headline = src | split: '## Headline' | last | split: '## ' | first | strip | split: ' | ' -%}
+{%- assign tldr = src | split: '**TL;DR**' | last | split: '## ' | first | replace: '> - ', '- ' -%}
+<div class="hero">
+  <div>
+    <h1>{{ headline[0] }}</h1>
+    {% for line in headline offset: 1 %}<p class="lead">{{ line }}</p>
+    {% endfor %}
+    <p class="acts"><a class="btn" href="#how-i-can-help">How I can help</a><a class="btn alt" href="https://www.linkedin.com/in/andrew-collecott-6b45931a/">Message me on LinkedIn</a></p>
+  </div>
+  {% include loop.html %}
+</div>
+<div class="tldr">{{ tldr | markdownify }}</div>
+{% include sections.html src=src %}

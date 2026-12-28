@@ -48,7 +48,7 @@ I come to this as an operator. I've been building automated workflows for six ye
 - Secure patient portal: therapist-to-patient messaging through a private link with no patient login, messages encrypted at rest, a full audit trail, and no AI access to the conversation.
 - Designed for HIPAA-regulated data: runs on AWS under a signed BAA, with an encrypted, private-network database, AI inference through AWS Bedrock, and a single privacy gate in front of every AI call.
 
-**[RosieRE: AI onboarding agent for Wellspring Suites](https://curlybracesai.github.io/rosiere-case-study/)** (founder and builder). The platform runs 15 AI agents, each automating one stage of the client onboarding journey.
+**[RosieRE: AI onboarding agent for Wellspring Suites](https://rosiere.curlybraces.ai/)** (founder and builder). The platform runs 15 AI agents, each automating one stage of the client onboarding journey.
 
 - Built on top of Pipedrive, replacing Make.com and n8n low-code automations with custom TypeScript. Pipedrive is the first CRM supported, with others planned. It parses inquiries from web forms, email, voicemail, and SMS, screens 100+ partner listings with deterministic rules, then uses AI to rank the matches and draft a shortlist.
 - 15 agents run the full pipeline: intake & shortlists, survey updates, shortlist-only regeneration, location-partner introductions, partner notifications, intro follow-ups, tours, tour follow-ups, triage reports, partner check-ins, morning follow-ups (update summaries → make decisions → write drafts), and three backlog-triage stages (introduced to owner, in conversation with owner, actively touring).
@@ -83,7 +83,7 @@ I come to this as an operator. I've been building automated workflows for six ye
 
 - LinkedIn: [linkedin.com/in/andrew-collecott-6b45931a](https://www.linkedin.com/in/andrew-collecott-6b45931a/)
 - RosieCare: [rosie.curlybraces.ai](https://rosie.curlybraces.ai/)
-- RosieRE: [Product case study](https://curlybracesai.github.io/rosiere-case-study/)
+- RosieRE: [Product case study](https://rosiere.curlybraces.ai/)
 - GitHub profile: [github.com/CurlyBracesAI/andrew-collecott-profile](https://github.com/CurlyBracesAI/andrew-collecott-profile)
 - How I Build: [github.com/CurlyBracesAI/andrew-collecott-profile/blob/main/HOW-I-BUILD.md](https://github.com/CurlyBracesAI/andrew-collecott-profile/blob/main/HOW-I-BUILD.md)
 - Wellspring Suites: [wellspringsuites.com](https://www.wellspringsuites.com/)
@@ -171,7 +171,7 @@ This process runs RosieCare, an AI patient engagement platform for therapy pract
 
 - LinkedIn: [linkedin.com/in/andrew-collecott-6b45931a](https://www.linkedin.com/in/andrew-collecott-6b45931a/)
 - RosieCare: [rosie.curlybraces.ai](https://rosie.curlybraces.ai/)
-- RosieRE: [Product case study](https://curlybracesai.github.io/rosiere-case-study/)
+- RosieRE: [Product case study](https://rosiere.curlybraces.ai/)
 - GitHub profile: [github.com/CurlyBracesAI/andrew-collecott-profile](https://github.com/CurlyBracesAI/andrew-collecott-profile)
 - Wellspring Suites: [wellspringsuites.com](https://www.wellspringsuites.com/)
 - WhoDidntOpen: [whodidntopen.curlybraces.ai](https://whodidntopen.curlybraces.ai/)

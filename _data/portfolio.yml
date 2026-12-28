@@ -1,7 +1,7 @@
 # Used by the Portfolio menu on every page and the Portfolio list on the front page.
 - name: CurlyBraces
   url: https://curlybraces.ai/
-  about: Software development company
+  about: My software development company
 - name: RosieCare
   url: https://rosie.curlybraces.ai/
   about: Patient engagement platform for therapy practices

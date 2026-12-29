@@ -12,7 +12,7 @@ When speed matters, I start a project MVP in low-code AI-builder tools, then mov
 
 Not every change needs the whole team. The route depends on its size and risk: a large, risky change goes through every agent, while a small, low-risk change skips the early planning and audit, and finishes after a quick review and approval.
 
-I keep the process light. The full sequence, the whole team and the competing views are only for material changes; smaller work runs a shorter path, the review scales to the risk, and the shared notes are trimmed once they grow — so the process never becomes heavier than the work itself.
+I keep the process light. The full process, the whole team and the competing views are only for material changes; smaller work runs a shorter path, the review scales to the risk, and the shared notes are trimmed once they grow — so the process never becomes heavier than the work itself.
 
 ## The team
 

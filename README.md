@@ -23,12 +23,12 @@ I come to this as an operator. I've been building automated workflows for six ye
 
 ## How I can help
 
-1. **You have an idea for an AI product or SaaS platform.** I'll help you shape it, then build it, deploy it and run it. I did this with RosieCare, a multi-tenant healthcare SaaS application, and RosieRE, a multi-agent in-house efficiency platform.
+1. **You have an idea for an AI product or SaaS platform.** I'll help you shape it, then build it, deploy it and run it, as I did with RosieCare and RosieRE.
 2. **Your AI-built platform or automation is stuck.** It works in the demo but breaks with real users, or you're not sure it's safe to put in front of customers. I'll find what's breaking, fix what the AI couldn't, and add the checks that keep it working: human review where it matters, tracing and tests.
-3. **You've outgrown Make, n8n or Zapier.** I'll move your workflows onto custom code you own, as I did taking RosieRE off Make.com and n8n.
+3. **You've outgrown your low-code tools.** I'll move your workflows onto custom code you own, as I did with RosieRE.
 4. **You want an AI agent on top of the tools you already run.** Intake, follow-ups, scheduling, reporting, built on your CRM, email and calendar, with a person approving anything that goes to a customer.
 
-**Free review to start.** Send me what you're building or what's stuck. If it's a fit, I'll look at it and come back with a written plan: what to build first, the stack, an estimate in hours and a timeline. **Or start with a two-week migration sprint:** I take the one Make/n8n workflow that breaks most often and rebuild it in production TypeScript, with tests, tracing and version control. I estimate the hours up front.
+**Free review to start.** Send me what you're building or what's stuck. If it's a fit, I'll look at it and come back with a written plan: what to build first, the stack, an estimate in hours and a timeline. **Or start with a two-week migration sprint:** I take the one low-code workflow that breaks most often and rebuild it in production TypeScript, with tests, tracing and version control. I estimate the hours up front.
 
 ## Selected work
 

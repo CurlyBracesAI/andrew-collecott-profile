@@ -1,4 +1,4 @@
-{%- comment -%} Pop-up inquiry form. Every email link on the page opens it. Without an endpoint the links stay ordinary email links. {%- endcomment -%}
+{%- comment -%} Pop-up inquiry form. Every email link on the page opens it, and so does any link to /contact/ in the page text. Without an endpoint the links stay ordinary email links. {%- endcomment -%}
 <dialog class="ask-box" id="inquiry" aria-labelledby="inquiry-title" data-endpoint="{{ site.inquiry_endpoint }}">
   <div class="ask-head"><h2 id="inquiry-title">Send an inquiry</h2><button type="button" class="shut" aria-label="Close">×</button></div>
   <form>
@@ -30,7 +30,7 @@
       send = form.querySelector('[type=submit]'), sent = box.querySelector('.sent'), busy = false;
   function show(done) { form.hidden = done; sent.hidden = !done; }
   function open(e) { e.preventDefault(); if (!box.open) box.showModal(); }
-  document.querySelectorAll('a[href^="mailto:{{ site.email }}"]').forEach(function (a) {
+  document.querySelectorAll('a[href^="mailto:{{ site.email }}"], main a[href$="/contact/"]').forEach(function (a) {
     a.setAttribute('aria-haspopup', 'dialog');
     a.addEventListener('click', open);
   });

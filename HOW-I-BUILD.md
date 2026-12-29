@@ -44,10 +44,10 @@ These standing rules are written down and every agent reads them at the start of
 
 ## How I prove it works
 
-A passing test is not treated as proof that the result is right.
+A passing test doesn’t prove the result is right, so I check it in five ways.
 
 - **Every confirmed fault becomes a saved test** with fictional data and a clear expected result, so the same mistake cannot quietly return.
-- **Full checks run on every finished change** (type checks, build and the relevant test suites) before anything is committed.
+- **Full checks run on every finished change** before it is released.
 - **Live validation after release** uses test records only, and the result is recorded separately from the deployment.
 - **Every AI call is traced**, so I can see what the model was given and what it returned.
 - **Status is written down honestly:** each feature is marked as local, deployed or live-validated, and limits are stated rather than glossed over.

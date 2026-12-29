@@ -2,7 +2,7 @@
 
 Dec 28, 2026 · Andrew Collecott
 
-I’ve built my own **adversarial multi-agent loop** for developing AI agents and platforms. Different AI agents plan, build and independently check the work. They challenge each other’s decisions, find weaknesses and send work back for correction until it passes review and testing. I direct the process, resolve conflicts and approve what goes live.
+CurlyLoop is my own **adversarial multi-agent system** for developing AI agents and platforms. Specialist AI agents plan, build and independently check the work. They challenge each other’s decisions, find weaknesses and send work back for correction until it passes review and testing. I direct the process, resolve conflicts and approve what goes live.
 
 I work directly with founders, owners and their teams, taking a business idea through the brief, design, build, testing and daily operation. The same process lets me improve systems already in use, with each confirmed fault becoming a test against the same mistake happening again.
 

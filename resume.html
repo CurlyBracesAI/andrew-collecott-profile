@@ -15,4 +15,7 @@ id_class: resume
   </div>
   <img class="face" src="{{ '/assets/andrew-collecott.jpg' | relative_url }}" width="450" height="450" alt="Andrew Collecott">
 </div>
-{% include sections.html src=src %}
+{%- assign halves = src | split: '**Technology:**' -%}
+{%- assign main = halves[0] -%}
+{% include sections.html src=main %}
+<div class="tech"><p><strong>Technology:</strong> {{ halves[1] | strip }}</p></div>

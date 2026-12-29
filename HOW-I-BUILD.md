@@ -14,7 +14,7 @@ Not every change needs the whole team. The route depends on its size and risk: a
 
 I keep the process light. The full process, the whole team and the competing views are only for material changes; smaller work runs a shorter path, the review scales to the risk, and the shared notes are trimmed once they grow — so the process never becomes heavier than the work itself.
 
-## The team
+## The CurlyLoop team
 
 Each agent has one job and limits on what it may change.
 
@@ -24,14 +24,12 @@ Each agent has one job and limits on what it may change.
 | Planning assistant | Hermes (DeepSeek) | Helps me set priorities and briefs the architect | Act on its own |
 | Architect | Codex (ChatGPT), alt Cowork (Claude) | Audits, designs, writes handoffs, reviews every change | Edit application code unless I assign it |
 | Developer | Claude Code, alt Cline (VS Code, DeepSeek) | Builds, tests and releases approved work | Expand its own access or edit its own rules |
-| QA Engineer | OpenCode (Mistral) | Critically reviews each step's work before it passes to the next | Change the work it reviews |
 | Interface developer | Cursor (Composer), Replit (initial UI), alt v0 Vercel | Visual and layout work | Change behaviour outside its brief |
+| QA Engineer | OpenCode (Mistral) | Critically reviews each step's work before it passes to the next | Change the work it reviews |
 
 The agents coordinate through various shared markdown files. Every finding, approval, handoff and result is recorded there, so I never relay messages between them.
 
 Tools shift with the job. I often run alternative tools to get competing views at each stage before a change moves forward. The roles stay fixed; the tools behind them vary.
-
-Interface work runs through the same sequence. When a change touches the screen, the Interface Developer builds the visual part within the build step and hands it to the Developer to wire up, then it goes through the same review and approval as any other change.
 
 ## Rules that keep it safe
 

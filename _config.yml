@@ -1,7 +1,7 @@
 # Site settings for andrew.curlybraces.ai (GitHub Pages).
 # The page text lives in README.md, HOW-I-BUILD.md and RESUME.md: edit those and the site follows.
 title: Andrew Collecott
-description: AI Product Builder and Operator. AI agents and SaaS platforms that streamline business operations.
+description: AI Product Builder and Operator. AI SaaS platforms and agentic systems that streamline business operations.
 url: https://andrew.curlybraces.ai
 email: andrew@curlybraces.ai
 markdown: kramdown

@@ -36,6 +36,7 @@
         {% for item in site.data.portfolio %}<li><a href="{{ item.url }}" target="_blank" rel="noopener">{{ item.name }}<span class="sr"> (opens in a new tab)</span></a></li>
         {% endfor %}</ul>
     </details>
+    <a href="{{ '/contact/' | relative_url }}"{% if page.id_class == 'contact' %} aria-current="page"{% endif %}>Contact</a>
   </nav>
 </header>
 <main id="main">

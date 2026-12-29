@@ -53,8 +53,8 @@ I come to this as an operator. I've been building automated workflows for six ye
 
 **[WhoDidntOpen: proof of message for the email your software sends](https://whodidntopen.curlybraces.ai/)**
 
-- For proposals, contracts, invoices, forms and reports: a simple daily email shows who hasn't opened a message, then drafts the follow-up.
-- HIPAA support offered if required.
+- **Daily email report:** for proposals, contracts, invoices, forms and reports, a simple daily email shows who hasn't opened a message, then drafts the follow-up.
+- **HIPAA support:** offered if required.
 
 ## Currently building
 

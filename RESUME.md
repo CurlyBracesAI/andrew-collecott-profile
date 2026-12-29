@@ -63,6 +63,7 @@ Owned and operated Lauderdale Estates in London, building experience in running 
 
 ## Education
 
-Art & Design (Bachelor's degree), University of Suffolk
+Bachelor's degree in Art & Design, University of Suffolk<br>
+Majored in Photography and Graphic Design
 
 **Technology:** TypeScript, React, Node.js, Python, PostgreSQL, AWS, LangChain, Pipedrive and other CRM integrations.

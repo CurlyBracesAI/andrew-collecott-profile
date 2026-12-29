@@ -26,7 +26,7 @@ I come to this as an operator. I've been building automated workflows for six ye
 1. **You have an idea for an AI product or SaaS platform.** I'll help you shape it, then build it, deploy it and run it, as I did with RosieCare and RosieRE.
 2. **Your AI-built platform or automation is stuck.** It works in the demo but breaks with real users, or you're not sure it's safe to put in front of customers. I'll find what's breaking, fix what the AI couldn't, and add the checks that keep it working: human review where it matters, tracing and tests.
 3. **You've outgrown your low-code tools.** I'll move your workflows onto custom code you own, as I did with RosieRE.
-4. **You want an AI agent on top of the tools you already run.** Intake, follow-ups, scheduling, reporting, built on your CRM, email and calendar, with a person approving anything that goes to a customer.
+4. **You want an AI agent on top of the tools you already run.** Intake, follow-ups, scheduling, reporting, built on your CRM, email and calendar. A person approves every AI-written message before it goes to a customer. Standard automated messages can go out on their own.
 
 **Free review to start.** Send me what you're building or what's stuck. If it's a fit, I'll look at it and come back with a written plan: what to build first, the stack, an estimate in hours and a timeline. **Or start with a two-week migration sprint:** I take the one low-code workflow that breaks most often and rebuild it in production TypeScript, with tests, tracing and version control. I estimate the hours up front.
 
@@ -46,7 +46,7 @@ I come to this as an operator. I've been building automated workflows for six ye
 - **Built on top of Pipedrive:** replaces low-code automations with custom TypeScript. It reads inquiries from web forms, email, voicemail and SMS, screens 100+ partner listings with fixed rules, then uses AI to rank the matches and draft a shortlist.
 - **15 agents run the full pipeline:** intake and shortlists, partner introductions, tours, follow-ups, triage reports and partner check-ins.
 - **Daily follow-up workflow:** keeps a saved summary of each active client's history, decides office by office who to contact, then writes one email and text per person.
-- **Human in the loop:** only the first welcome message sends automatically. Everything after that is saved as a draft that I review, edit and send.
+- **Human in the loop:** every AI-written message is saved as a draft that I review, edit and send. Only the standard welcome message goes out automatically.
 - **Safeguards built in:** sender identity is never guessed, partners see only their own locations, recipients are re-verified before sending, and a failed step holds the draft instead of sending it.
 - **Claude models chosen per task:** every call is traced in Langfuse for audit and cost tracking, and each confirmed drafting fault is saved as a regression test.
 - **In daily use:** saves 30 hours of manual work a week.
@@ -65,7 +65,7 @@ I come to this as an operator. I've been building automated workflows for six ye
 
 - **RosieCare:** TypeScript, React, Node.js/Express, PostgreSQL, Drizzle ORM, AWS (ECS Fargate, RDS, Bedrock, SES, SNS, S3, Secrets Manager), GitHub Actions, Google Calendar API, Claude models, Textmagic.
 - **RosieRE:** TypeScript, Node.js/Express, PostgreSQL, Railway, Pipedrive API, Fastmail, LangChain, Langfuse, Claude models, Postmark, Textmagic, Doppler.
-- **Built with:** Codex, Claude Code, Cline (VS Code), Cursor, Cowork, Hermes, DeepSeek, ChatGPT and v0 (Vercel).
+- **Built with:** Codex, Claude Code, Cline (VS Code), Cursor, Cowork, Hermes, DeepSeek, ChatGPT, OpenCode (Mistral) and v0 (Vercel).
 - **Low-code / AI builders:** Make, n8n, Zapier, Replit and Lovable, plus Python in Make and n8n.
 
 ## Availability

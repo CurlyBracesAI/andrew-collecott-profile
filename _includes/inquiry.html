@@ -1,0 +1,62 @@
+{%- comment -%} Pop-up inquiry form. Every email link on the page opens it. Without an endpoint the links stay ordinary email links. {%- endcomment -%}
+<dialog class="ask-box" id="inquiry" aria-labelledby="inquiry-title" data-endpoint="{{ site.inquiry_endpoint }}">
+  <div class="ask-head"><h2 id="inquiry-title">Send an inquiry</h2><button type="button" class="shut" aria-label="Close">×</button></div>
+  <form>
+    <p>I read every inquiry myself.</p>
+    <fieldset>
+      <div class="pair">
+        <label>Name<input name="name" autocomplete="name" required minlength="2" maxlength="100"></label>
+        <label>Email<input name="email" type="email" autocomplete="email" required maxlength="254"></label>
+      </div>
+      <label>How can I help?<textarea name="message" rows="5" required minlength="20" maxlength="5000"></textarea></label>
+      <div hidden><label>Website<input name="website" tabindex="-1" autocomplete="off"></label></div>
+      <p class="small">I’ll use these details to respond to your inquiry. Please don’t include patient details or other sensitive information.</p>
+      <p class="bad" role="alert" hidden>Your inquiry could not be sent. Your message is still here. Please try again, or email {{ site.email }}.</p>
+      <button class="btn" type="submit">Send inquiry</button>
+    </fieldset>
+    <p class="small">Prefer email? Write to <strong>{{ site.email }}</strong>.</p>
+  </form>
+  <div class="sent" role="status" hidden>
+    <p><strong>Thanks, your inquiry has been sent.</strong></p>
+    <p>If it’s a fit, I’ll reply to the email address you gave.</p>
+    <button class="btn" type="button">Done</button>
+  </div>
+</dialog>
+<script>
+(function () {
+  var box = document.getElementById('inquiry'), endpoint = box.dataset.endpoint;
+  if (!endpoint || !box.showModal) return;
+  var form = box.querySelector('form'), set = form.querySelector('fieldset'), bad = form.querySelector('.bad'),
+      send = form.querySelector('[type=submit]'), sent = box.querySelector('.sent'), busy = false;
+  function show(done) { form.hidden = done; sent.hidden = !done; }
+  function open(e) { e.preventDefault(); if (!box.open) box.showModal(); }
+  document.querySelectorAll('a[href^="mailto:{{ site.email }}"]').forEach(function (a) {
+    a.setAttribute('aria-haspopup', 'dialog');
+    a.addEventListener('click', open);
+  });
+  document.querySelectorAll('.ask-open').forEach(function (b) { b.hidden = false; b.addEventListener('click', open); });
+  function shut() { if (!busy) box.close(); }
+  box.querySelector('.shut').addEventListener('click', shut);
+  sent.querySelector('button').addEventListener('click', shut);
+  box.addEventListener('cancel', function (e) { if (busy) e.preventDefault(); });
+  box.addEventListener('close', function () { show(false); });
+  box.addEventListener('mousedown', function (e) {
+    var r = box.getBoundingClientRect();
+    if (e.target === box && (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom)) shut();
+  });
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (busy) return;
+    var f = form.elements, stop = new AbortController(), timer = setTimeout(function () { stop.abort(); }, 15000);
+    var data = {
+      name: f.name.value, email: f.email.value, website: f.website.value,
+      message: f.message.value
+    };
+    busy = true; set.disabled = true; bad.hidden = true; send.textContent = 'Sending…';
+    fetch(endpoint, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(data), signal: stop.signal, credentials: 'omit' })
+      .then(function (r) { if (!r.ok) throw new Error('not sent'); form.reset(); show(true); sent.querySelector('button').focus(); })
+      .catch(function () { bad.hidden = false; })
+      .then(function () { clearTimeout(timer); busy = false; set.disabled = false; send.textContent = 'Send inquiry'; if (!bad.hidden) send.focus(); });
+  });
+})();
+</script>

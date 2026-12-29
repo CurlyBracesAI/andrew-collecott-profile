@@ -37,8 +37,7 @@ These standing rules are written down and every agent reads them at the start of
 
 - **Plain language.** Before a significant change, the business rule must be stated in one plain sentence. Jargon cannot hide an unclear rule.
 - **Fix the root cause.** No prompt tweaks or patches over a deeper problem.
-- **One path, not many.** Shared logic lives in one place so channels and features cannot drift apart.
-- **Fail closed.** If data is missing, unclear or unreadable, the system holds and flags it rather than guessing.
+- **Stop when unsure.** If data is missing, unclear or unreadable, the system holds and flags it rather than guessing.
 - **Human in the loop.** AI-written messages are drafts until a person reviews and sends them.
 - **Approval for anything that matters.** Changes, sends, spending and releases each need my explicit yes. A past approval does not carry over.
 - **Privacy first.** No credentials or personal data in logs, reports or code history.

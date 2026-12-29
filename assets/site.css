@@ -26,6 +26,8 @@ nav a:hover,nav a[aria-current]{border-color:var(--sun)}
 .menu ul a:hover{background:var(--soft)}
 .hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(28px,5vw,80px);align-items:center;padding:clamp(28px,5vw,72px) var(--gut) clamp(40px,6vw,88px);background:var(--blue);color:#fff}
 .hero.slim{grid-template-columns:minmax(0,820px)}
+.hero.with-face{grid-template-columns:minmax(0,820px) auto;justify-content:space-between}
+.face{display:block;width:clamp(200px,20vw,260px);height:auto;border-radius:50%}
 .hero a:not(.btn){color:#fff}
 h1{font-size:clamp(36px,5.2vw,64px);line-height:1.05;letter-spacing:-.02em;margin:0 0 22px;font-weight:700;text-wrap:balance}
 .lead{font-size:clamp(19px,2vw,24px);line-height:1.35;margin:0 0 10px}
@@ -66,7 +68,8 @@ td:first-child{font-weight:600}
 .foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 24px;padding:26px var(--gut);background:var(--ink);color:#fff}
 .foot a{color:#fff;padding:10px 0}
 @media(max-width:820px){
-  .hero,.sec{grid-template-columns:minmax(0,1fr)}
+  .hero,.hero.with-face,.sec{grid-template-columns:minmax(0,1fr)}
+  .face{width:140px;order:-1}
   .loop{max-width:340px}
 }
 @media(max-width:600px){

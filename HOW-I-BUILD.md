@@ -52,14 +52,14 @@ A passing test doesn’t prove the result is right, so I check it in five ways.
 - **Every AI call is traced**, so I can see what the model was given and what it returned.
 - **Status is written down honestly:** each feature is marked as local, deployed or live-validated, and limits are stated rather than glossed over.
 
-## What this means for a client
+## What this means for you
 
-- **Speed without shortcuts.** Agents do the typing; the review, testing and approval steps stay in place.
+- **Speed without shortcuts.** AI agents speed up the build, and every review, test and approval stays in place.
 - **You see what is happening.** Every decision and its reason is written down and can be shared with you.
 - **Your data stays protected.** Sensitive information stays out of logs and shared reports, and only reaches an AI model through an approved, controlled path.
 - **It keeps improving after launch.** The same process maintains and extends what I build, as it does for my own products in daily use.
 
-This process runs RosieCare, an AI patient engagement platform for therapy practices, and RosieRE, the AI onboarding agent behind my own office-matching business.
+I use CurlyLoop to build and maintain RosieCare, an AI patient engagement platform for therapy practices, and RosieRE, the AI onboarding agent behind my own office-matching business.
 
 ## Links
 

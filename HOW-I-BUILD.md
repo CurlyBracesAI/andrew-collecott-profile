@@ -12,14 +12,6 @@ When speed matters, I start a project MVP in low-code AI-builder tools, then mov
 
 Not every change needs the whole sequence. Where a change starts and ends depends on its size and risk: a large, risky change enters at the top and runs every step, while a small, low-risk change enters partway — skipping the early planning and audit — and exits sooner, after a quick review and approval.
 
-1. **I decide the outcome.** A business problem, stated in plain English, with the result I expect.
-2. **A planning agent turns it into a brief.** It records what we agreed and hands it on as a direction, not a rigid recipe.
-3. **An architect agent audits first.** It reads the current code, specs and past decisions, finds the root cause and writes a handoff. It can push back if the evidence points elsewhere.
-4. **A developer agent builds it.** It makes the change, adds tests and reports the cause, the change, the checks and what is still unproven.
-5. **The QA engineer reviews independently.** It checks the actual changes and test results, not just the report, and sends back any corrections.
-6. **I approve the release.** Committing, deploying, live runs and sending messages each need my explicit approval.
-7. **It is checked live.** After deployment the system's health is confirmed, then the change is validated with test records before anyone calls it done.
-
 I keep the process light. The full sequence, the whole team and the competing views are only for material changes; smaller work runs a shorter path, the review scales to the risk, and the shared notes are trimmed once they grow — so the process never becomes heavier than the work itself.
 
 ## The team

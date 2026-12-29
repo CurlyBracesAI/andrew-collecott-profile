@@ -58,8 +58,8 @@ I come to this as an operator. I've been building automated workflows for six ye
 
 ## Currently building
 
-- **RosieCare:** an AI chatbot and AI phone assistant so patients can book a consultation 24 hours a day, automatic appointment confirmations and reminders from fixed, approved templates, and deeper integrations with the EHRs practices already use.
-- **RosieRE:** support for CRMs beyond Pipedrive, so the same agents can run on top of other businesses' existing systems.
+- **RosieCare:** an AI chatbot and AI phone assistant so patients can book a consultation 24 hours a day, automatic appointment confirmations and reminders, and deeper EHR integrations.
+- **RosieRE:** support for CRMs beyond Pipedrive, so the same agents can run on other businesses' existing systems.
 
 ## Stack used
 

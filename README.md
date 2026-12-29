@@ -34,12 +34,12 @@ I come to this as an operator. I've been building automated workflows for six ye
 
 **[RosieCare: multi-tenant SaaS patient engagement platform for psychotherapy practices](https://rosie.curlybraces.ai/)** (founder and product architect, developed with The Flatiron Center for Psychotherapy)
 
-- Built for group practices: captures patient inquiries by email, phone, and web form, drafts stage-appropriate outreach, and runs follow-up sequences.
-- Human in the loop: every AI-drafted patient message is reviewed by a clinician before sending, through a one-tap mobile web flow.
-- Nine-stage patient journey across three phases (first outreach, re-engagement, appointments), with each practice choosing who speaks at each stage (director, coordinator or treating therapist), role-based permissions, inbound email pipeline and SMS messaging.
-- Linked to the practice's EHR (SimplePractice) through a dedicated team member account: it detects booked consults from the practice calendar, offers appointment times only from each therapist's verified calendar availability, and hands the patient over at the first regular session. Deeper EHR integrations are on the roadmap.
-- Secure patient portal: therapist-to-patient messaging through a private link with no patient login, messages encrypted at rest, a full audit trail, and no AI access to the conversation.
-- Built for HIPAA-regulated data: runs on AWS under a signed BAA, with an encrypted, private-network database, AI inference through AWS Bedrock, and a single privacy gate in front of every AI call.
+- **Built for group practices:** captures patient inquiries by email, phone and web form, drafts outreach for each stage, and runs follow-up sequences.
+- **Human in the loop:** a clinician reviews every AI-drafted patient message before it's sent, through a one-tap mobile web flow.
+- **Nine-stage patient journey:** covers first outreach, re-engagement and appointments. Each practice chooses who speaks at each stage: director, coordinator or treating therapist.
+- **Linked to the practice's EHR (SimplePractice):** detects booked consults, offers only times from each therapist's verified calendar, and hands the patient over at the first regular session.
+- **Secure patient portal:** therapist-to-patient messaging through a private link with no patient login, messages encrypted at rest, a full audit trail, and no AI access to the conversation.
+- **Built for HIPAA-regulated data:** runs on AWS under a signed BAA, with an encrypted, private-network database, AI inference through AWS Bedrock, and a single privacy gate in front of every AI call.
 
 **[RosieRE: AI onboarding agent for Wellspring Suites](https://rosiere.curlybraces.ai/)** (founder and builder). The platform runs 15 AI agents, each automating one stage of the client onboarding journey.
 

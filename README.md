@@ -70,7 +70,9 @@ I come to this as an operator. I've been building automated workflows for six ye
 
 ## Availability
 
-5–20 hours per week, flexible-term engagements, 1099. New York (Eastern Time), remote or on-site in NYC.
+I'm available 5–20 hours a week on flexible terms, as a 1099 contractor. I'm based in New York (Eastern Time) and work remotely or on-site in the city.
+
+**[Send an inquiry](https://andrew.curlybraces.ai/contact/)** and tell me how I can help.
 
 ## Links
 

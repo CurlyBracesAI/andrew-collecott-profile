@@ -14,7 +14,7 @@ id_class: profile
     <h1>{{ headline[0] }}</h1>
     {% for line in headline offset: 1 %}<p class="lead">{{ line }}</p>
     {% endfor %}
-    <p class="acts"><a class="btn" href="#how-i-can-help">How I can help</a><a class="btn alt" href="https://www.linkedin.com/in/andrew-collecott-6b45931a/">Message me on LinkedIn</a></p>
+    <p class="acts"><a class="btn" href="#how-i-can-help">How I can help</a><a class="btn alt" href="mailto:{{ site.email }}">Email me</a><a class="btn alt" href="https://www.linkedin.com/in/andrew-collecott-6b45931a/">Message me on LinkedIn</a></p>
   </div>
   {% include loop.html %}
 </div>

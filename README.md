@@ -87,6 +87,7 @@ I come to this as an operator. I've been building automated workflows for six ye
 - [Consulting Profile](https://andrew.curlybraces.ai/consulting-profile/)
 - [How I Work](https://andrew.curlybraces.ai/how-i-work/)
 - [LinkedIn](https://www.linkedin.com/in/andrew-collecott-6b45931a/)
+- [andrew@curlybraces.ai](mailto:andrew@curlybraces.ai)
 
 **Portfolio**
 

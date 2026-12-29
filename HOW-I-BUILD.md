@@ -80,6 +80,7 @@ This process runs RosieCare, an AI patient engagement platform for therapy pract
 - [Consulting Profile](https://andrew.curlybraces.ai/consulting-profile/)
 - [How I Work](https://andrew.curlybraces.ai/how-i-work/)
 - [LinkedIn](https://www.linkedin.com/in/andrew-collecott-6b45931a/)
+- [andrew@curlybraces.ai](mailto:andrew@curlybraces.ai)
 
 **Portfolio**
 

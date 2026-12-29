@@ -7,16 +7,17 @@ id_class: profile
 {%- capture src %}{% include_relative README.md %}{% endcapture -%}
 {%- capture nl %}
 {% endcapture -%}
-{%- assign headline = src | split: '## Headline' | last | split: '## ' | first | strip | split: ' | ' -%}
-{%- assign tldr = src | split: '**TL;DR**' | last | split: '## ' | first | replace: '> - ', '- ' -%}
+{%- assign opening = src | split: '## ' | first | split: 'Andrew Collecott' | last | strip -%}
+{%- assign mark = nl | append: '- ' -%}
+{%- assign intro = opening | split: mark | first | strip -%}
+{%- assign points = opening | remove_first: intro | strip -%}
 <div class="hero">
   <div>
-    <h1>{{ headline[0] }}</h1>
-    {% for line in headline offset: 1 %}<p class="lead">{{ line }}</p>
-    {% endfor %}
+    <h1>Consulting Profile</h1>
+    <div class="intro">{{ intro | markdownify }}</div>
     <p class="acts"><a class="btn" href="#how-i-can-help">How I can help</a><a class="btn alt" href="mailto:{{ site.email }}">Email me</a><a class="btn alt" href="https://www.linkedin.com/in/andrew-collecott-6b45931a/">Message me on LinkedIn</a></p>
   </div>
   {% include loop.html %}
 </div>
-<div class="tldr">{{ tldr | markdownify }}</div>
+<div class="tldr">{{ points | markdownify }}</div>
 {% include sections.html src=src %}

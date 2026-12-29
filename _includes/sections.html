@@ -5,7 +5,7 @@
 {%- assign parts = include.src | split: mark -%}
 {%- for part in parts offset: 1 -%}
 {%- assign heading = part | split: nl | first | strip -%}
-{%- unless heading == 'Headline' or heading == 'Links' -%}
+{%- unless heading == 'Links' -%}
 {%- assign lead = heading | append: nl %}
 <section class="sec" id="{{ heading | slugify }}">
 <h2>{{ heading }}</h2>

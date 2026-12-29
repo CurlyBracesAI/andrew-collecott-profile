@@ -1,20 +1,13 @@
 # Consulting Profile
 
-Dec 28, 2026 · @Andrew Collecott
+Dec 29, 2026 · @Andrew Collecott
 
-> **TL;DR**
-> - **Build from scratch.** Turn an idea, a messy business process or an early prototype into a production AI agent or SaaS platform, as I did with RosieCare.
-> - **See it in use.** RosieCare, a multi-tenant healthcare SaaS platform built for HIPAA-regulated data, helps therapy practices manage patient engagement, run nurture sequences and track analytics over time.
-> - **Upgrade what you have.** If your product has outgrown Make, n8n or Zapier, I'll rebuild it in production Python or TypeScript, as I did with RosieRE, which runs 15 AI agents and saves Wellspring Suites 30 hours a week.
-> - **Start with a free review.** If it's a fit, you'll get a written plan. Or start with a two-week migration sprint.
+I build AI agents and SaaS platforms for companies and startups. Hire me to build a new product, fix one that's stuck, move your low-code workflows onto custom code, or add AI agents to the tools you already run.
 
-## Headline
-
-AI Product Builder and Operator | AI agents and SaaS platforms that streamline business operations | CRM and workflow automation, any industry
-
-## Best fit
-
-Companies and startups that want an AI agent or platform built to streamline their operations. I can work directly with owners and management to agree the brief and framework, or sit with non-technical teams such as sales and operations to map their process and automate it.
+- **Build from scratch.** Turn an idea, a messy business process or an early prototype into a production AI agent or SaaS platform, as I did with RosieCare.
+- **See it in use.** RosieCare, a multi-tenant healthcare SaaS platform built for HIPAA-regulated data, helps therapy practices manage patient engagement, run nurture sequences and track analytics over time.
+- **Upgrade what you have.** If your product has outgrown low-code tools, I'll rebuild it in production Python or TypeScript, as I did with RosieRE, which runs 15 AI agents and saves Wellspring Suites 30 hours a week.
+- **Start with a free review.** If it's a fit, you'll get a written plan. Or start with a two-week migration sprint.
 
 ## Summary
 

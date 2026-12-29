@@ -42,13 +42,24 @@ I own the requirements and delivery; AI coding agents write the code, and I appr
 
 **Founder & Principal** · November 2007 to December 2018
 
+Founded and operated a serviced-office and coworking business: 18,000 sq ft across two floors at 373 Park Avenue South, with private offices, coworking and meeting rooms for entrepreneurs and small businesses.
+
+- Worked directly with clients to understand their needs and deliver the right workspace.
+- Headed the IT department, supporting over 100 personnel, and built the IT and internet infrastructure for the offices.
+
 ### LedianSpace London
 
 **Managing Director** · January 2002 to October 2008
 
+Managed a serviced-office and coworking business in London. Led day-to-day business operations and client relationships, matching workspace services to the needs of businesses and entrepreneurs.
+
+- Built the IT and internet hardware infrastructure for the offices I managed, when business internet was still in its infancy.
+
 ### Lauderdale Estates, London
 
 **Owner** · December 1994 to December 2001
+
+Owned and operated Lauderdale Estates in London, building experience in running a business and managing client relationships.
 
 ## Education
 

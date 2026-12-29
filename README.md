@@ -11,15 +11,15 @@ I build AI agents and SaaS platforms for companies and startups. Hire me to buil
 
 ## Summary
 
-I build AI agents and platforms from scratch, taking them from your brief to a finished product. I can also build on top of the tools your business already runs. I've built several multi-agent systems this way, including a multi-tenant SaaS platform, taking each from initial concept through architecture, deployment, and daily operation.
+I build AI agents and platforms from scratch, taking them from your brief to a finished product. I can also build on top of the tools your business already runs. I've built several multi-agent systems this way, including [RosieCare](https://rosie.curlybraces.ai/), a multi-tenant SaaS platform.
 
-I’ve also built my own **adversarial multi-agent loop** for developing these systems. Different AI agents plan, build and independently check the work. They challenge each other’s decisions, find weaknesses and send work back for correction until it passes review and testing. I direct the process, resolve conflicts and approve what goes live.
+I've also built **CurlyLoop**, my own adversarial multi-agent system for developing them. Specialist AI agents plan, build and independently check the work. I direct the process, resolve conflicts and approve what goes live.
 
-I work directly with founders, owners and their teams, taking a business idea through the brief, design, build, testing and daily operation. The same process lets me improve systems already in use, with each confirmed fault becoming a test against the same mistake happening again.
+I work directly with founders, owners and their teams, taking a business idea through the brief, design, build, testing and daily operation.
 
-I work across both low-code and custom code, and I specialize in moving businesses from one to the other by taking agents and platforms off low-code and AI-builder tools like Make, n8n, Zapier, Replit and Lovable and onto custom Python/TypeScript, as I did moving RosieRE from Make.com and n8n automations to a custom TypeScript system.
+I work across both low-code and custom code, and I specialize in moving businesses from low-code tools onto custom Python/TypeScript, as I did with [RosieRE](https://rosiere.curlybraces.ai/).
 
-I come to this as an operator. I've been building automated workflows for six years, and AI agents and platforms for the last two. I founded Wellspring Suites, which matches therapists and wellness professionals with office space from a network of over 100 partner suites across New York, and have run it since 2020. AI agents now handle its client onboarding, matching clients to offices, shortlist reports, introductions, tour scheduling, and follow-ups. I built these systems to solve problems in my own businesses and those of my clients.
+I come to this as an operator. I've been building automated workflows for six years, and AI agents and platforms for the last two. I founded Wellspring Suites, which matches therapists and wellness professionals with office space from a network of over 100 partner suites across New York, and have run it since 2020. AI agents now handle its client onboarding, from matching clients to offices through to tour scheduling and follow-ups. I built these systems to solve problems in my own businesses and those of my clients.
 
 ## How I can help
 

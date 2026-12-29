@@ -6,7 +6,7 @@ Dec 28, 2026 · @Andrew Collecott
 > - **Build from scratch.** Turn an idea, a messy business process or an early prototype into a production AI agent or SaaS platform, as I did with RosieCare.
 > - **See it in use.** RosieCare, a multi-tenant healthcare SaaS platform built for HIPAA-regulated data, helps therapy practices manage patient engagement, run nurture sequences and track analytics over time.
 > - **Upgrade what you have.** If your product has outgrown Make, n8n or Zapier, I'll rebuild it in production Python or TypeScript, as I did with RosieRE, which runs 15 AI agents and saves Wellspring Suites 30 hours a week.
-> - **Start with a free review and written plan,** or a two-week migration sprint.
+> - **Start with a free review.** If it's a fit, you'll get a written plan. Or start with a two-week migration sprint.
 
 ## Headline
 
@@ -46,7 +46,7 @@ I come to this as an operator. I've been building automated workflows for six ye
 - Nine-stage patient journey across three phases (first outreach, re-engagement, appointments), with each practice choosing who speaks at each stage (director, coordinator or treating therapist), role-based permissions, inbound email pipeline and SMS messaging.
 - Linked to the practice's EHR (SimplePractice) through a dedicated team member account: it detects booked consults from the practice calendar, offers appointment times only from each therapist's verified calendar availability, and hands the patient over at the first regular session. Deeper EHR integrations are on the roadmap.
 - Secure patient portal: therapist-to-patient messaging through a private link with no patient login, messages encrypted at rest, a full audit trail, and no AI access to the conversation.
-- Designed for HIPAA-regulated data: runs on AWS under a signed BAA, with an encrypted, private-network database, AI inference through AWS Bedrock, and a single privacy gate in front of every AI call.
+- Built for HIPAA-regulated data: runs on AWS under a signed BAA, with an encrypted, private-network database, AI inference through AWS Bedrock, and a single privacy gate in front of every AI call.
 
 **[RosieRE: AI onboarding agent for Wellspring Suites](https://rosiere.curlybraces.ai/)** (founder and builder). The platform runs 15 AI agents, each automating one stage of the client onboarding journey.
 

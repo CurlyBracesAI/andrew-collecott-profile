@@ -6,3 +6,5 @@ url: https://andrew.curlybraces.ai
 email: andrew@curlybraces.ai
 markdown: kramdown
 exclude: [README.md, HOW-I-BUILD.md, RESUME.md, scripts, Gemfile, Gemfile.lock, vendor]
+# AWS endpoint for the pop-up inquiry form. Remove it and the email links go back to opening an email program.
+inquiry_endpoint: https://6okyqx1dg2.execute-api.us-east-2.amazonaws.com/live/contact

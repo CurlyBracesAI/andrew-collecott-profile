@@ -101,3 +101,4 @@ td:first-child{font-weight:600}
   .body li{margin-bottom:3pt;break-inside:avoid}
   a{text-decoration:none}
 }
+.foot .contact{display:inline-flex;gap:24px}

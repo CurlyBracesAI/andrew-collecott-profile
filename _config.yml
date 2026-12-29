@@ -3,5 +3,6 @@
 title: Andrew Collecott
 description: AI Product Builder and Operator. AI agents and SaaS platforms that streamline business operations.
 url: https://andrew.curlybraces.ai
+email: andrew@curlybraces.ai
 markdown: kramdown
 exclude: [README.md, HOW-I-BUILD.md, RESUME.md, scripts, Gemfile, Gemfile.lock, vendor]

@@ -4,7 +4,7 @@
 
 AI agents and SaaS platforms that streamline business operations
 
-New York · [andrew.curlybraces.ai](https://andrew.curlybraces.ai/) · [LinkedIn](https://www.linkedin.com/in/andrew-collecott-6b45931a/)
+New York · [andrew@curlybraces.ai](mailto:andrew@curlybraces.ai) · [andrew.curlybraces.ai](https://andrew.curlybraces.ai/) · [LinkedIn](https://www.linkedin.com/in/andrew-collecott-6b45931a/)
 
 ## Summary
 

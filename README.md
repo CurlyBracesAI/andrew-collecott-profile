@@ -43,13 +43,13 @@ I come to this as an operator. I've been building automated workflows for six ye
 
 **[RosieRE: AI onboarding agent for Wellspring Suites](https://rosiere.curlybraces.ai/)** (founder and builder). The platform runs 15 AI agents, each automating one stage of the client onboarding journey.
 
-- Built on top of Pipedrive, replacing Make.com and n8n low-code automations with custom TypeScript. Pipedrive is the first CRM supported, with others planned. It parses inquiries from web forms, email, voicemail, and SMS, screens 100+ partner listings with deterministic rules, then uses AI to rank the matches and draft a shortlist.
-- 15 agents run the full pipeline: intake & shortlists, survey updates, shortlist-only regeneration, location-partner introductions, partner notifications, intro follow-ups, tours, tour follow-ups, triage reports, partner check-ins, morning follow-ups (update summaries → make decisions → write drafts), and three backlog-triage stages (introduced to owner, in conversation with owner, actively touring).
-- A three-step daily follow-up workflow: Rosie keeps a saved summary of each active client's full history, decides office by office whether to contact the client, the owner, both or nobody, then writes one consolidated email and text per person.
-- Human in the loop: only the first-touch welcome sends automatically. Everything after that is saved as an unsent draft that I review, edit, and send one at a time.
-- Safeguards built in: sender identity is never guessed, partners see only their own locations, recipients are re-verified before sending, and a failed step holds the draft instead of sending it.
-- Claude models chosen per task (extraction, ranking, decisions and drafting), with every call traced in Langfuse for audit and cost tracking, and each confirmed drafting fault saved as a regression test.
-- In daily use, saving 30 hours of manual work a week.
+- **Built on top of Pipedrive:** replaces low-code automations with custom TypeScript. It reads inquiries from web forms, email, voicemail and SMS, screens 100+ partner listings with fixed rules, then uses AI to rank the matches and draft a shortlist.
+- **15 agents run the full pipeline:** intake and shortlists, partner introductions, tours, follow-ups, triage reports and partner check-ins.
+- **Daily follow-up workflow:** keeps a saved summary of each active client's history, decides office by office who to contact, then writes one email and text per person.
+- **Human in the loop:** only the first welcome message sends automatically. Everything after that is saved as a draft that I review, edit and send.
+- **Safeguards built in:** sender identity is never guessed, partners see only their own locations, recipients are re-verified before sending, and a failed step holds the draft instead of sending it.
+- **Claude models chosen per task:** every call is traced in Langfuse for audit and cost tracking, and each confirmed drafting fault is saved as a regression test.
+- **In daily use:** saves 30 hours of manual work a week.
 
 **[WhoDidntOpen: proof of message for the email your software sends](https://whodidntopen.curlybraces.ai/)**
 

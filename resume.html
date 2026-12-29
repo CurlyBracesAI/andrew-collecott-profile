@@ -7,11 +7,12 @@ id_class: resume
 ---
 {%- capture src %}{% include_relative RESUME.md %}{% endcapture -%}
 {%- assign intro = src | split: '## ' | first | remove_first: '# Andrew Collecott' -%}
-<div class="hero slim">
+<div class="hero slim with-face">
   <div>
     <h1>Andrew Collecott</h1>
     <div class="intro">{{ intro | markdownify }}</div>
     <p class="acts"><a class="btn" href="{{ '/assets/Andrew-Collecott-Resume.pdf' | relative_url }}" download>Download PDF</a></p>
   </div>
+  <img class="face" src="{{ '/assets/andrew-collecott.jpg' | relative_url }}" width="450" height="450" alt="Andrew Collecott">
 </div>
 {% include sections.html src=src %}

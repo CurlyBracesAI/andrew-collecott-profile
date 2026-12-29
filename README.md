@@ -39,7 +39,7 @@ I come to this as an operator. I've been building automated workflows for six ye
 
 ## Selected work
 
-**RosieCare: multi-tenant SaaS patient engagement platform for psychotherapy practices** (founder and product architect, developed with The Flatiron Center for Psychotherapy)
+**[RosieCare: multi-tenant SaaS patient engagement platform for psychotherapy practices](https://rosie.curlybraces.ai/)** (founder and product architect, developed with The Flatiron Center for Psychotherapy)
 
 - Built for group practices: captures patient inquiries by email, phone, and web form, drafts stage-appropriate outreach, and runs follow-up sequences.
 - Human in the loop: every AI-drafted patient message is reviewed by a clinician before sending, through a one-tap mobile web flow.
@@ -58,7 +58,7 @@ I come to this as an operator. I've been building automated workflows for six ye
 - Claude models chosen per task (extraction, ranking, decisions and drafting), with every call traced in Langfuse for audit and cost tracking, and each confirmed drafting fault saved as a regression test.
 - In daily use, saving 30 hours of manual work a week.
 
-**WhoDidntOpen: proof of message for the email your software sends**
+**[WhoDidntOpen: proof of message for the email your software sends](https://whodidntopen.curlybraces.ai/)**
 
 - For proposals, contracts, invoices, forms and reports: a simple daily email shows who hasn't opened a message, then drafts the follow-up.
 - HIPAA support offered if required.

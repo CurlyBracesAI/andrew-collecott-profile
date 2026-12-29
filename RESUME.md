@@ -26,7 +26,7 @@ Design, build and operate AI agents and applications, owning discovery, product 
 - Built [RosieRE](https://rosiere.curlybraces.ai/), a platform of 15 AI agents on Pipedrive, in daily use at Wellspring Suites. Replaced Make.com and n8n low-code automations with custom TypeScript. Automates client onboarding, matching and follow-up preparation, saving 30 hours of manual work a week.
 - Built [WhoDidntOpen](https://whodidntopen.curlybraces.ai/), which gives proof of message for the email your software sends, such as proposals, contracts and invoices. A simple daily email tells you who hasn't opened your email messages, then drafts the follow-up. HIPAA support offered if required.
 
-Work includes TypeScript, React, Node.js, PostgreSQL, AWS, CRM integrations, email and SMS workflows. I direct the build and own delivery; AI coding agents write the code.
+I direct the build and own delivery; AI coding agents write the code.
 
 ### Wellspring Suites, New York
 
@@ -36,7 +36,7 @@ Founded [Wellspring Suites](https://www.wellspringsuites.com/) in 2020. An autom
 
 - Since January 2025, built, integrated and operated RosieRE, a platform of multiple AI agents layered on CRM, to automate client onboarding, shortlist preparation, introductions, scheduling and follow-ups. Replaced Make.com and n8n low-code automations with custom TypeScript. Saves 30 hours of manual work a week through a three-step daily workflow that updates client summaries, decides the next action for each office and prepares consolidated email and SMS drafts for human review and sending.
 
-Work includes Pipedrive, TypeScript, Node.js, PostgreSQL, LangChain, Claude models, Fastmail and Postmark. I own the requirements and delivery; AI coding agents write the code, and I approve what goes live.
+I own the requirements and delivery; AI coding agents write the code, and I approve what goes live.
 
 ### LedianSpace NYC
 
@@ -53,3 +53,5 @@ Work includes Pipedrive, TypeScript, Node.js, PostgreSQL, LangChain, Claude mode
 ## Education
 
 Art & Design (Bachelor's degree), University of Suffolk
+
+**Technology:** TypeScript, React, Node.js, Python, PostgreSQL, AWS, LangChain, Pipedrive and other CRM integrations.

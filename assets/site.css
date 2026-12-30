@@ -65,6 +65,8 @@ h3+p{margin-top:0}
 table{border-collapse:collapse;width:100%;font-size:15.5px;line-height:1.45}
 th,td{text-align:left;vertical-align:top;padding:12px 14px 12px 0;border-bottom:1px solid var(--line)}
 td:first-child{font-weight:600}
+/* Code Developer and Interface Developer read as one group */
+#the-curlyloop-team tbody tr:nth-child(4) td{border-bottom:0;padding-bottom:4px}
 .foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 24px;padding:26px var(--gut);background:var(--ink);color:#fff}
 .foot a{color:#fff;padding:10px 0}
 .after{padding:clamp(32px,4.5vw,60px) var(--gut);font-size:18px}
@@ -106,11 +108,10 @@ button:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
   thead{display:none}
   tr{display:block;padding:14px 0;border-bottom:1px solid var(--line)}
   td{display:block;border:0;padding:2px 0}
-  tr:first-child td:nth-child(4){display:none}
+  #the-curlyloop-team tbody tr:nth-child(4){border-bottom:0;padding-bottom:0}
   td:nth-child(n+2)::before{font-weight:600;color:var(--blue)}
   td:nth-child(2)::before{content:"Tool: "}
   td:nth-child(3)::before{content:"Does: "}
-  td:nth-child(4)::before{content:"Cannot: "}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media print{

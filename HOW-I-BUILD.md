@@ -17,28 +17,22 @@ When speed matters, I start a project MVP in low-code AI-builder tools, then mov
 
 I use CurlyLoop to build and maintain RosieCare, an AI patient engagement platform for therapy practices, and RosieRE, the AI onboarding agent behind my own office-matching business.
 
-## How a change moves
-
-Not every change needs the whole team. The route depends on its size and risk: a large, risky change goes through every agent, while a small, low-risk change skips the early planning and audit, and finishes after a quick review and approval.
-
-I keep the process light. The full process, the whole team and the competing views are only for material changes; smaller work runs a shorter path, the review scales to the risk, and the shared notes are trimmed once they grow — so the process never becomes heavier than the work itself.
-
 ## The CurlyLoop team
 
 Each agent has one job and limits on what it may change.
 
-| Role | Tool | Does | Cannot |
-| --- | --- | --- | --- |
-| Owner | Me | Decides what is built, what clients see and what goes live |  |
-| Planning assistant | Hermes (DeepSeek) | Helps me set priorities and briefs the architect | Act on its own |
-| Architect | Codex (ChatGPT), alt Cowork (Claude) | Audits, designs, writes handoffs, reviews every change | Edit application code unless I assign it |
-| Developer | Claude Code, alt Cline (VS Code, DeepSeek) | Builds, tests and releases approved work | Expand its own access or edit its own rules |
-| Interface developer | Cursor (Composer), Replit (initial UI), alt v0 Vercel | Visual and layout work | Change behaviour outside its brief |
-| QA Engineer | OpenCode (Mistral) | Works alongside the developer, checking the work and sending it back until it passes | Change the work it reviews |
+| Role | Tool | Does |
+| --- | --- | --- |
+| Owner | Me | Decides what is built, what clients see and what goes live |
+| Planning Assistant | Hermes | Helps me set priorities and briefs the Architect |
+| Architect | Codex, or Cowork | Audits, designs, writes handoffs, reviews every change |
+| Code Developer | Claude Code, or Cline | Builds, tests and releases approved work |
+| Interface Developer | Cursor, Replit, or v0 | Designs and builds the screens |
+| QA Engineer | OpenCode | Works alongside the Developers, checking the work and sending it back until it passes |
 
-The agents coordinate through various shared markdown files. Every finding, approval, handoff and result is recorded there, so I never relay messages between them.
+The agents hand work to each other through shared files, where every finding, approval and result is recorded. The roles stay fixed, but the tools can change with the job, and I often run a second tool to get a competing view.
 
-Tools shift with the job. I often run alternative tools to get competing views at each stage before a change moves forward. The roles stay fixed; the tools behind them vary.
+Not every change needs the whole team. A large, risky change goes through every agent; a small, low-risk change takes a shorter route, and still gets a review and my approval.
 
 ## Rules that keep it safe
 

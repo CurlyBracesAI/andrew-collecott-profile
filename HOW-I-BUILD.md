@@ -19,7 +19,7 @@ I use CurlyLoop to build and maintain RosieCare, an AI patient engagement platfo
 
 ## The CurlyLoop team
 
-Each agent has one job and limits on what it may change.
+Each role has one job, and each agent has limits on what it may change.
 
 | Role | Tool | Does |
 | --- | --- | --- |
@@ -43,6 +43,8 @@ Every agent reads these rules at the start of each session.
 - **Stop when unsure.** If information is missing or unclear, the work stops and is flagged. Nobody guesses.
 - **Ask every time.** Changes, spending and releases each need my approval. A past approval doesn't carry over.
 - **Check it live.** After every release, the result is checked on the live system, using test records only.
+
+**[Send an inquiry](https://andrew.curlybraces.ai/contact/)** and tell me how I can help.
 
 ## Links
 

@@ -36,24 +36,13 @@ Not every change needs the whole team. A large, risky change goes through every 
 
 ## Rules that keep it safe
 
-These standing rules are written down and every agent reads them at the start of each session.
+Every agent reads these rules at the start of each session.
 
-- **Plain language.** Before a significant change, the business rule must be stated in one plain sentence. Jargon cannot hide an unclear rule.
-- **Fix the root cause.** No prompt tweaks or patches over a deeper problem.
-- **Stop when unsure.** If data is missing, unclear or unreadable, the system holds and flags it rather than guessing.
-- **Human in the loop.** AI-written messages are drafts until a person reviews and sends them.
-- **Approval for anything that matters.** Changes, sends, spending and releases each need my explicit yes. A past approval does not carry over.
-- **Privacy first.** No credentials or personal data in logs, reports or code history.
-
-## How I prove it works
-
-A passing test doesn’t prove the result is right, so I check it in five ways.
-
-- **Every confirmed fault becomes a saved test** with fictional data and a clear expected result, so the same mistake cannot quietly return.
-- **Full checks run on every finished change** before it is released.
-- **Live validation after release** uses test records only, and the result is recorded separately from the deployment.
-- **Every AI call is traced**, so I can see what the model was given and what it returned.
-- **Status is written down honestly:** each feature is marked as local, deployed or live-validated, and limits are stated rather than glossed over.
+- **Say it plainly.** Before a significant change, the business rule is written in one plain sentence.
+- **Debug to the root cause.** Bugs are fixed at the source, not patched over. Each confirmed bug becomes a regression test, so it can't quietly return.
+- **Stop when unsure.** If information is missing or unclear, the work stops and is flagged. Nobody guesses.
+- **Ask every time.** Changes, spending and releases each need my approval. A past approval doesn't carry over.
+- **Check it live.** After every release, the result is checked on the live system, using test records only.
 
 ## Links
 

@@ -8,58 +8,43 @@ CurlyLoop is my own **adversarial multi-agent system** for developing AI platfor
 
 When speed matters, I start a project MVP in low-code AI-builder tools, then move the work onto custom code through this same process once it outgrows them.
 
-## How a change moves
+## What this means for you
 
-Not every change needs the whole team. The route depends on its size and risk: a large, risky change goes through every agent, while a small, low-risk change skips the early planning and audit, and finishes after a quick review and approval.
+- **Fast, and checked.** AI agents speed up the build. Every change is reviewed and tested, and nothing goes live without my approval.
+- **You know where your project stands.** You get plain-English reports, and every decision and the reason for it is written down.
+- **Your data stays protected.** Sensitive information stays out of logs and reports, and only reaches an AI model through an approved, controlled path.
+- **Support after launch.** I use the same process to maintain and extend what I build.
 
-I keep the process light. The full process, the whole team and the competing views are only for material changes; smaller work runs a shorter path, the review scales to the risk, and the shared notes are trimmed once they grow — so the process never becomes heavier than the work itself.
+I use CurlyLoop to build and maintain RosieCare, an AI patient engagement platform for therapy practices, and RosieRE, the AI onboarding agent behind my own office-matching business.
 
 ## The CurlyLoop team
 
-Each agent has one job and limits on what it may change.
+Each role has one job, and each agent has limits on what it may change.
 
-| Role | Tool | Does | Cannot |
-| --- | --- | --- | --- |
-| Owner | Me | Decides what is built, what clients see and what goes live |  |
-| Planning assistant | Hermes (DeepSeek) | Helps me set priorities and briefs the architect | Act on its own |
-| Architect | Codex (ChatGPT), alt Cowork (Claude) | Audits, designs, writes handoffs, reviews every change | Edit application code unless I assign it |
-| Developer | Claude Code, alt Cline (VS Code, DeepSeek) | Builds, tests and releases approved work | Expand its own access or edit its own rules |
-| Interface developer | Cursor (Composer), Replit (initial UI), alt v0 Vercel | Visual and layout work | Change behaviour outside its brief |
-| QA Engineer | OpenCode (Mistral) | Works alongside the developer, checking the work and sending it back until it passes | Change the work it reviews |
+| Role | Tool | Does |
+| --- | --- | --- |
+| Owner | Me | Decides what is built, what clients see and what goes live |
+| Planning Assistant | Hermes | Helps me set priorities and briefs the Architect |
+| Architect | Codex, or Cowork | Audits, designs, writes handoffs, reviews every change |
+| Code Developer | Claude Code, or Cline | Builds, tests and releases approved work |
+| Interface Developer | Cursor, Replit, or v0 | Designs and builds the screens |
+| QA Engineer | OpenCode | Works alongside the Developers, checking the work and sending it back until it passes |
 
-The agents coordinate through various shared markdown files. Every finding, approval, handoff and result is recorded there, so I never relay messages between them.
+The agents hand work to each other through shared files, where every finding, approval and result is recorded. The roles stay fixed, but the tools can change with the job, and I often run a second tool to get a competing view.
 
-Tools shift with the job. I often run alternative tools to get competing views at each stage before a change moves forward. The roles stay fixed; the tools behind them vary.
+Not every change needs the whole team. A large, risky change goes through every agent; a small, low-risk change takes a shorter route, and still gets a review and my approval.
 
 ## Rules that keep it safe
 
-These standing rules are written down and every agent reads them at the start of each session.
+Every agent reads these rules at the start of each session.
 
-- **Plain language.** Before a significant change, the business rule must be stated in one plain sentence. Jargon cannot hide an unclear rule.
-- **Fix the root cause.** No prompt tweaks or patches over a deeper problem.
-- **Stop when unsure.** If data is missing, unclear or unreadable, the system holds and flags it rather than guessing.
-- **Human in the loop.** AI-written messages are drafts until a person reviews and sends them.
-- **Approval for anything that matters.** Changes, sends, spending and releases each need my explicit yes. A past approval does not carry over.
-- **Privacy first.** No credentials or personal data in logs, reports or code history.
+- **Say it plainly.** Before a significant change, the business rule is written in one plain sentence.
+- **Debug to the root cause.** Bugs are fixed at the source, not patched over. Each confirmed bug becomes a regression test, so it can't quietly return.
+- **Stop when unsure.** If information is missing or unclear, the work stops and is flagged. Nobody guesses.
+- **Ask every time.** Changes, spending and releases each need my approval. A past approval doesn't carry over.
+- **Check it live.** After every release, the result is checked on the live system, using test records only.
 
-## How I prove it works
-
-A passing test doesn’t prove the result is right, so I check it in five ways.
-
-- **Every confirmed fault becomes a saved test** with fictional data and a clear expected result, so the same mistake cannot quietly return.
-- **Full checks run on every finished change** before it is released.
-- **Live validation after release** uses test records only, and the result is recorded separately from the deployment.
-- **Every AI call is traced**, so I can see what the model was given and what it returned.
-- **Status is written down honestly:** each feature is marked as local, deployed or live-validated, and limits are stated rather than glossed over.
-
-## What this means for you
-
-- **Speed without shortcuts.** AI agents speed up the build, and every review, test and approval stays in place.
-- **You see what is happening.** Every decision and its reason is written down and can be shared with you.
-- **Your data stays protected.** Sensitive information stays out of logs and shared reports, and only reaches an AI model through an approved, controlled path.
-- **It keeps improving after launch.** The same process maintains and extends what I build, as it does for my own products in daily use.
-
-I use CurlyLoop to build and maintain RosieCare, an AI patient engagement platform for therapy practices, and RosieRE, the AI onboarding agent behind my own office-matching business.
+**[Send an inquiry](https://andrew.curlybraces.ai/contact/)** and tell me how I can help.
 
 ## Links
 

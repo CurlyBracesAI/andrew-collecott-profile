@@ -8,6 +8,15 @@ CurlyLoop is my own **adversarial multi-agent system** for developing AI platfor
 
 When speed matters, I start a project MVP in low-code AI-builder tools, then move the work onto custom code through this same process once it outgrows them.
 
+## What this means for you
+
+- **Fast, and checked.** AI agents speed up the build. Every change is reviewed and tested, and nothing goes live without my approval.
+- **You know where your project stands.** You get plain-English reports, and every decision and the reason for it is written down.
+- **Your data stays protected.** Sensitive information stays out of logs and reports, and only reaches an AI model through an approved, controlled path.
+- **Support after launch.** I use the same process to maintain and extend what I build.
+
+I use CurlyLoop to build and maintain RosieCare, an AI patient engagement platform for therapy practices, and RosieRE, the AI onboarding agent behind my own office-matching business.
+
 ## How a change moves
 
 Not every change needs the whole team. The route depends on its size and risk: a large, risky change goes through every agent, while a small, low-risk change skips the early planning and audit, and finishes after a quick review and approval.
@@ -51,15 +60,6 @@ A passing test doesn’t prove the result is right, so I check it in five ways.
 - **Live validation after release** uses test records only, and the result is recorded separately from the deployment.
 - **Every AI call is traced**, so I can see what the model was given and what it returned.
 - **Status is written down honestly:** each feature is marked as local, deployed or live-validated, and limits are stated rather than glossed over.
-
-## What this means for you
-
-- **Speed without shortcuts.** AI agents speed up the build, and every review, test and approval stays in place.
-- **You see what is happening.** Every decision and its reason is written down and can be shared with you.
-- **Your data stays protected.** Sensitive information stays out of logs and shared reports, and only reaches an AI model through an approved, controlled path.
-- **It keeps improving after launch.** The same process maintains and extends what I build, as it does for my own products in daily use.
-
-I use CurlyLoop to build and maintain RosieCare, an AI patient engagement platform for therapy practices, and RosieRE, the AI onboarding agent behind my own office-matching business.
 
 ## Links
 

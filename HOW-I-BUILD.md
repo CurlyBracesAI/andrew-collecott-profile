@@ -25,7 +25,7 @@ Each agent has one job and limits on what it may change.
 | Architect | Codex (ChatGPT), alt Cowork (Claude) | Audits, designs, writes handoffs, reviews every change | Edit application code unless I assign it |
 | Developer | Claude Code, alt Cline (VS Code, DeepSeek) | Builds, tests and releases approved work | Expand its own access or edit its own rules |
 | Interface developer | Cursor (Composer), Replit (initial UI), alt v0 Vercel | Visual and layout work | Change behaviour outside its brief |
-| QA Engineer | OpenCode (Mistral) | Critically reviews each step's work before it passes to the next | Change the work it reviews |
+| QA Engineer | OpenCode (Mistral) | Works alongside the developer, checking the work and sending it back until it passes | Change the work it reviews |
 
 The agents coordinate through various shared markdown files. Every finding, approval, handoff and result is recorded there, so I never relay messages between them.
 

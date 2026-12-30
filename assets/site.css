@@ -38,8 +38,7 @@ h1{font-size:clamp(36px,5.2vw,64px);line-height:1.05;letter-spacing:-.02em;margi
 .loop{width:100%;max-width:440px;justify-self:center}
 .loop text{text-anchor:middle;font-weight:700;font-size:24px;fill:var(--blue)}
 .loop circle{fill:#fff}
-.loop .mid{fill:#fff;font-size:18px;font-weight:500}
-.loop .ok{fill:var(--ink);font-size:17px}
+.loop .role{font-size:16px;font-weight:500;letter-spacing:-.2px}
 .brief{max-width:58ch;margin:8px 0 0;font-size:18px}
 .brief+.brief{margin-top:16px}
 .groups{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px clamp(32px,6vw,96px);padding:clamp(32px,4.5vw,60px) var(--gut) clamp(40px,6vw,80px)}

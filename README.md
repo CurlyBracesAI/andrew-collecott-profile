@@ -65,7 +65,7 @@ I come to this as an operator. I've been building automated workflows for six ye
 
 - **RosieCare:** TypeScript, React, Node.js/Express, PostgreSQL, Drizzle ORM, AWS (ECS Fargate, RDS, Bedrock, SES, SNS, S3, Secrets Manager), GitHub Actions, Google Calendar API, Claude models, Textmagic.
 - **RosieRE:** TypeScript, Node.js/Express, PostgreSQL, Railway, Pipedrive API, Fastmail, LangChain, Langfuse, Claude models, Postmark, Textmagic, Doppler.
-- **Built with:** Codex, Claude Code, Cline, Cursor, Cowork, Hermes, OpenCode and v0.
+- **Built with:** Codex, Claude Code, Cline (in VS Code), Cursor, Cowork, Hermes, OpenCode and v0.
 - **Low-code / AI builders:** Make, n8n, Zapier, Replit and Lovable, plus Python in Make and n8n.
 
 ## Availability

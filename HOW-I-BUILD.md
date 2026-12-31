@@ -26,11 +26,11 @@ Each role has one job, and each agent has limits on what it may change.
 | Owner | Me | Decides what is built, what clients see and what goes live |
 | Planning Assistant | Hermes | Helps me set priorities and briefs the Architect |
 | Architect | Codex, or Cowork | Audits, designs, writes handoffs, reviews every change |
-| Code Developer | Claude Code, or Cline | Builds, tests and releases approved work |
-| Interface Developer | Cursor, Replit, or v0 | Designs and builds the screens |
+| Code Developer | Claude Code, or Cline in VS Code | Builds, tests and releases approved work |
+| Interface Developer | Cursor, Replit, or Devin (with Figma) | Designs and builds the screens |
 | QA Engineer | OpenCode | Works alongside the Developers, checking the work and sending it back until it passes |
 
-The agents hand work to each other through shared files, where every finding, approval and result is recorded. The roles stay fixed, but the tools can change with the job, and I often run a second tool to get a competing view.
+The agents hand work to each other through shared markdown files, where every finding, approval and result is recorded. The roles stay fixed, but the tools can change with the job, and I often run a second tool to get a competing view.
 
 Not every change needs the whole team. A large, risky change goes through every agent; a small, low-risk change takes a shorter route, and still gets a review and my approval.
 

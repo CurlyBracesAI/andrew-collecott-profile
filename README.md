@@ -13,7 +13,7 @@ I build AI SaaS platforms and agentic systems for companies and startups. Hire m
 
 I build AI platforms and agentic systems from scratch, taking them from your brief to a finished product. I can also build on top of the tools your business already runs. I've built several multi-agent systems this way, including [RosieCare](https://rosie.curlybraces.ai/), a multi-tenant SaaS platform.
 
-I've also built **CurlyLoop**, my own adversarial multi-agent system for developing them. Specialist AI agents plan, build and independently check the work. I direct the process, resolve conflicts and approve what goes live.
+I've also built [**CurlyLoop**](https://andrew.curlybraces.ai/how-i-work/), my own adversarial multi-agent system for developing them. Specialist AI agents plan, build and independently check the work. I direct the process, resolve conflicts and approve what goes live.
 
 I work directly with founders, owners and their teams, taking a business idea through the brief, design, build, testing and daily operation.
 
